@@ -1,0 +1,74 @@
+[
+  {
+    "Model": "CNN + CTC (không RNN, 15 ep)",
+    "CER (%)": 10.47,
+    "WER (%)": 30.9,
+    "Exact Line (%)": 8.96,
+    "Inference (ms/dòng)": 16.45,
+    "Training Time": "44.1 phút",
+    "Parameters": "5,371,489"
+  },
+  {
+    "Model": "CRNN + LSTM 1 chiều + CTC (15 ep)",
+    "CER (%)": 9.81,
+    "WER (%)": 28.68,
+    "Exact Line (%)": 11.44,
+    "Inference (ms/dòng)": 19.52,
+    "Training Time": "64.6 phút",
+    "Parameters": "6,645,089"
+  },
+  {
+    "Model": "CRNN + BiLSTM + CTC (Greedy, 25 ep)",
+    "CER (%)": 6.67,
+    "WER (%)": 19.3,
+    "Exact Line (%)": 23.38,
+    "Inference (ms/dòng)": 15.67,
+    "Training Time": "75.9 phút",
+    "Parameters": "8,525,409"
+  },
+  {
+    "Model": "CRNN + BiLSTM + CTC (Beam k=5, 25 ep)",
+    "CER (%)": 6.58,
+    "WER (%)": 18.93,
+    "Exact Line (%)": 23.88,
+    "Inference (ms/dòng)": 26.68,
+    "Training Time": "75.9 phút",
+    "Parameters": "8,525,409"
+  },
+  {
+    "Model": "TrOCR-Small (Pretrained Zero-shot)",
+    "CER (%)": 65.9,
+    "WER (%)": 107.78,
+    "Exact Line (%)": 0.0,
+    "Inference (ms/dòng)": 170.24,
+    "Training Time": "0 phút (Zero-shot; FT ~86p/ep)",
+    "Parameters": "61,596,672"
+  },
+  {
+    "Model": "VietOCR Handwriting (Pretrained 60k dòng, Zero-shot UIT)",
+    "CER (%)": 12.41,
+    "WER (%)": 33.33,
+    "Exact Line (%)": 8.96,
+    "Inference (ms/dòng)": 612.0,
+    "Training Time": "Pretrained (0.00% CER chữ in)",
+    "Parameters": "~37M (ONNX FP16)"
+  },
+  {
+    "Model": "VietOCR General (vgg_transformer, Zero-shot UIT)",
+    "CER (%)": 26.88,
+    "WER (%)": 60.51,
+    "Exact Line (%)": 0.0,
+    "Inference (ms/dòng)": 552.6,
+    "Training Time": "Pretrained (chuyên chữ in)",
+    "Parameters": "~37M (PyTorch)"
+  },
+  {
+    "Model": "VietOCR Handwriting Fine-tuned (Mixed Replay, 8 ep)",
+    "CER (%)": 9.47,
+    "WER (%)": 23.49,
+    "Exact Line (%)": 17.91,
+    "Inference (ms/dòng)": 660.2,
+    "Training Time": "~89 phút GPU (8 ep, Mixed Replay)",
+    "Parameters": "37,650,217 (PyTorch)"
+  }
+]

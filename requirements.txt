@@ -1,0 +1,42 @@
+# Core Deep Learning (cài bản hỗ trợ CUDA trên Windows bằng lệnh trong README)
+torch>=2.3.0
+torchvision>=0.18.0
+
+# Dataset & Hugging Face Hub
+datasets>=2.20.0
+huggingface_hub>=0.24.0
+pyarrow>=16.0.0
+
+# Image Processing & Scientific Computing
+numpy>=1.26.0
+pillow>=10.0.0
+opencv-python>=4.9.0
+scipy>=1.12.0
+
+# Data Analysis, Splitting & Visualization
+pandas>=2.1.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Configuration, CLI & Progress
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Demo Web App
+streamlit>=1.36.0
+
+# Pretrained Vietnamese OCR Engine (Hướng A - VietOCR + ONNX Runtime)
+onnxruntime>=1.19.0
+einops>=0.8.0
+gdown>=5.2.0
+# Cài vietocr với --no-deps để giữ nguyên PyTorch 2.x & Pillow 10+ mới nhất:
+# pip install --no-deps vietocr
+
+# Advanced Model Experiment (Giai đoạn 7 - TrOCR)
+transformers>=4.42.0
+accelerate>=0.31.0
+sentencepiece>=0.2.0
+
+# Notebook Generation
+nbformat>=5.10.0

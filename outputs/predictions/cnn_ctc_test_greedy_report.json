@@ -1,0 +1,784 @@
+{
+  "model_dir": "D:\\handwritten regcogition\\models\\cnn_ctc",
+  "split": "test",
+  "decode_method": "greedy",
+  "beam_width": 1,
+  "num_samples": 201,
+  "parameters": 5371489,
+  "checkpoint_epoch": 15,
+  "inference_time_sec": 3.31,
+  "ms_per_line": 16.45,
+  "cer": 0.10472,
+  "wer": 0.30905,
+  "cer_details": {
+    "cer": 0.1047168371241032,
+    "substitutions": 878,
+    "deletions": 371,
+    "insertions": 123,
+    "total_chars": 13102
+  },
+  "wer_details": {
+    "wer": 0.30904856952761145,
+    "substitutions": 848,
+    "deletions": 60,
+    "insertions": 21,
+    "total_words": 3006
+  },
+  "error_analysis": {
+    "cer_with_diacritics": 0.10472,
+    "cer_without_diacritics": 0.08709,
+    "diacritic_cer_gap": 0.01763,
+    "exact_line_accuracy": 0.08955,
+    "exact_no_diacritic_accuracy": 0.11443,
+    "substitution_breakdown": {
+      "total_substitutions": 878,
+      "diacritic_only_errors": 210,
+      "diacritic_error_share": 0.2392,
+      "case_only_errors": 38,
+      "base_character_errors": 630
+    },
+    "total_deletions": 371,
+    "total_insertions": 123,
+    "top_confusion_pairs": [
+      {
+        "ref": "m",
+        "hyp": "n",
+        "count": 17
+      },
+      {
+        "ref": "u",
+        "hyp": "n",
+        "count": 16
+      },
+      {
+        "ref": "i",
+        "hyp": "n",
+        "count": 15
+      },
+      {
+        "ref": "n",
+        "hyp": "m",
+        "count": 10
+      },
+      {
+        "ref": "l",
+        "hyp": "b",
+        "count": 9
+      },
+      {
+        "ref": "b",
+        "hyp": "l",
+        "count": 9
+      },
+      {
+        "ref": "t",
+        "hyp": "l",
+        "count": 9
+      },
+      {
+        "ref": "ư",
+        "hyp": "u",
+        "count": 8
+      },
+      {
+        "ref": "ô",
+        "hyp": "â",
+        "count": 7
+      },
+      {
+        "ref": "x",
+        "hyp": "v",
+        "count": 6
+      },
+      {
+        "ref": "a",
+        "hyp": "n",
+        "count": 6
+      },
+      {
+        "ref": "y",
+        "hyp": "g",
+        "count": 6
+      },
+      {
+        "ref": "i",
+        "hyp": "h",
+        "count": 6
+      },
+      {
+        "ref": "g",
+        "hyp": "y",
+        "count": 6
+      },
+      {
+        "ref": "ã",
+        "hyp": "à",
+        "count": 5
+      },
+      {
+        "ref": "K",
+        "hyp": "k",
+        "count": 5
+      },
+      {
+        "ref": "l",
+        "hyp": "k",
+        "count": 5
+      },
+      {
+        "ref": "ộ",
+        "hyp": "ậ",
+        "count": 5
+      },
+      {
+        "ref": "i",
+        "hyp": "a",
+        "count": 5
+      },
+      {
+        "ref": "t",
+        "hyp": "k",
+        "count": 5
+      },
+      {
+        "ref": "r",
+        "hyp": "l",
+        "count": 5
+      },
+      {
+        "ref": "h",
+        "hyp": "l",
+        "count": 5
+      },
+      {
+        "ref": "ạ",
+        "hyp": "a",
+        "count": 5
+      },
+      {
+        "ref": "t",
+        "hyp": "i",
+        "count": 4
+      },
+      {
+        "ref": "o",
+        "hyp": "a",
+        "count": 4
+      },
+      {
+        "ref": "a",
+        "hyp": "ả",
+        "count": 4
+      },
+      {
+        "ref": "a",
+        "hyp": "à",
+        "count": 4
+      },
+      {
+        "ref": "V",
+        "hyp": "v",
+        "count": 4
+      },
+      {
+        "ref": "ị",
+        "hyp": "i",
+        "count": 4
+      },
+      {
+        "ref": "o",
+        "hyp": "ó",
+        "count": 4
+      }
+    ],
+    "top_diacritic_confusion_pairs": [
+      {
+        "ref": "ư",
+        "hyp": "u",
+        "count": 8
+      },
+      {
+        "ref": "ã",
+        "hyp": "à",
+        "count": 5
+      },
+      {
+        "ref": "ạ",
+        "hyp": "a",
+        "count": 5
+      },
+      {
+        "ref": "a",
+        "hyp": "ả",
+        "count": 4
+      },
+      {
+        "ref": "a",
+        "hyp": "à",
+        "count": 4
+      },
+      {
+        "ref": "ị",
+        "hyp": "i",
+        "count": 4
+      },
+      {
+        "ref": "o",
+        "hyp": "ó",
+        "count": 4
+      },
+      {
+        "ref": "ố",
+        "hyp": "ô",
+        "count": 4
+      },
+      {
+        "ref": "ố",
+        "hyp": "ó",
+        "count": 3
+      },
+      {
+        "ref": "ậ",
+        "hyp": "â",
+        "count": 3
+      },
+      {
+        "ref": "ủ",
+        "hyp": "ư",
+        "count": 3
+      },
+      {
+        "ref": "đ",
+        "hyp": "d",
+        "count": 3
+      },
+      {
+        "ref": "ế",
+        "hyp": "ê",
+        "count": 3
+      },
+      {
+        "ref": "ự",
+        "hyp": "ụ",
+        "count": 3
+      },
+      {
+        "ref": "á",
+        "hyp": "a",
+        "count": 3
+      },
+      {
+        "ref": "ủ",
+        "hyp": "u",
+        "count": 3
+      },
+      {
+        "ref": "à",
+        "hyp": "a",
+        "count": 3
+      },
+      {
+        "ref": "ì",
+        "hyp": "i",
+        "count": 3
+      },
+      {
+        "ref": "i",
+        "hyp": "ì",
+        "count": 3
+      },
+      {
+        "ref": "ấ",
+        "hyp": "ắ",
+        "count": 3
+      },
+      {
+        "ref": "ỏ",
+        "hyp": "o",
+        "count": 3
+      },
+      {
+        "ref": "ý",
+        "hyp": "y",
+        "count": 2
+      },
+      {
+        "ref": "ắ",
+        "hyp": "ấ",
+        "count": 2
+      },
+      {
+        "ref": "ở",
+        "hyp": "ờ",
+        "count": 2
+      },
+      {
+        "ref": "u",
+        "hyp": "ư",
+        "count": 2
+      }
+    ],
+    "top_deleted_chars": [
+      {
+        "char": " ",
+        "count": 57
+      },
+      {
+        "char": "n",
+        "count": 27
+      },
+      {
+        "char": "c",
+        "count": 26
+      },
+      {
+        "char": "i",
+        "count": 21
+      },
+      {
+        "char": "t",
+        "count": 18
+      },
+      {
+        "char": "ư",
+        "count": 13
+      },
+      {
+        "char": "l",
+        "count": 12
+      },
+      {
+        "char": "o",
+        "count": 11
+      },
+      {
+        "char": "đ",
+        "count": 11
+      },
+      {
+        "char": "h",
+        "count": 10
+      },
+      {
+        "char": "r",
+        "count": 10
+      },
+      {
+        "char": "\"",
+        "count": 8
+      },
+      {
+        "char": ".",
+        "count": 7
+      },
+      {
+        "char": "ì",
+        "count": 6
+      },
+      {
+        "char": "v",
+        "count": 6
+      }
+    ],
+    "top_inserted_chars": [
+      {
+        "char": " ",
+        "count": 17
+      },
+      {
+        "char": "c",
+        "count": 7
+      },
+      {
+        "char": "u",
+        "count": 7
+      },
+      {
+        "char": "i",
+        "count": 7
+      },
+      {
+        "char": "v",
+        "count": 6
+      },
+      {
+        "char": ".",
+        "count": 5
+      },
+      {
+        "char": ",",
+        "count": 5
+      },
+      {
+        "char": "r",
+        "count": 5
+      },
+      {
+        "char": "n",
+        "count": 4
+      },
+      {
+        "char": "m",
+        "count": 4
+      },
+      {
+        "char": "o",
+        "count": 4
+      },
+      {
+        "char": "á",
+        "count": 3
+      },
+      {
+        "char": "a",
+        "count": 3
+      },
+      {
+        "char": "g",
+        "count": 3
+      },
+      {
+        "char": "h",
+        "count": 3
+      }
+    ]
+  },
+  "best_examples": [
+    {
+      "hf_index": 138,
+      "ground_truth": "con \". Trường hợp nào làm thay là phạm luật, chỉ có điều hiện nay các \" ông",
+      "prediction": "con \". Trường hợp nào làm thay là phạm luật, chỉ có điều hiện nay các \" ông",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9333,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 75
+    },
+    {
+      "hf_index": 128,
+      "ground_truth": "cơ chế này. \" Nếu cứ dùng quyền lực hành chính nhà nước với mô hình khuôn",
+      "prediction": "cơ chế này. \" Nếu cứ dùng quyền lực hành chính nhà nước với mô hình khuôn",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9272,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 73
+    },
+    {
+      "hf_index": 123,
+      "ground_truth": "chúng ta cần thay đổi trong quan điểm, không nên để hệ thống hành chính",
+      "prediction": "chúng ta cần thay đổi trong quan điểm, không nên để hệ thống hành chính",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9456,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 71
+    },
+    {
+      "hf_index": 191,
+      "ground_truth": "doanh nghiệp nhà nước và việc tổ chức sắp xếp lại doanh nghiệp nhà",
+      "prediction": "doanh nghiệp nhà nước và việc tổ chức sắp xếp lại doanh nghiệp nhà",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9365,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 66
+    },
+    {
+      "hf_index": 49,
+      "ground_truth": "các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa doanh",
+      "prediction": "các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa doanh",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9199,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 65
+    },
+    {
+      "hf_index": 195,
+      "ground_truth": "xã hội hóa, phát triển xã hội học tập, ưu tiên đầu tư ngân",
+      "prediction": "xã hội hóa, phát triển xã hội học tập, ưu tiên đầu tư ngân",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9032,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 58
+    },
+    {
+      "hf_index": 167,
+      "ground_truth": "trong lĩnh vực đất đai và các công trình trọng điểm.",
+      "prediction": "trong lĩnh vực đất đai và các công trình trọng điểm.",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9416,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 52
+    },
+    {
+      "hf_index": 35,
+      "ground_truth": "Đảng theo phương châm hướng mạnh về cơ sở.",
+      "prediction": "Đảng theo phương châm hướng mạnh về cơ sở.",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9467,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 42
+    },
+    {
+      "hf_index": 140,
+      "ground_truth": "KHÁI QUÁT VỀ BIỂN ĐẢO VIỆT NAM",
+      "prediction": "KHÁI QUÁT VỀ BIỂN ĐẢO VIỆT NAM",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.9411,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 30
+    },
+    {
+      "hf_index": 139,
+      "ground_truth": "con \" không dám kêu mà thôi!",
+      "prediction": "con \" không dám kêu mà thôi!",
+      "cer": 0.0,
+      "wer": 0.0,
+      "confidence": 0.941,
+      "exact_match": true,
+      "diacritic_only_line_error": false,
+      "char_len": 28
+    }
+  ],
+  "worst_examples": [
+    {
+      "hf_index": 70,
+      "ground_truth": "cho những người trong cuộc, những người mà theo tôi vô cùng xứng đáng với danh",
+      "prediction": "cho nguài hong aủội, những \"gưảni ma \" ha0 bản vẻ cũùng xưáng đng va danh",
+      "cer": 0.3974,
+      "wer": 0.875,
+      "confidence": 0.8363,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 78
+    },
+    {
+      "hf_index": 84,
+      "ground_truth": "làm xấu đi môi trường đầu tư của thành phố hay không, và cũng",
+      "prediction": "bàn xi đi mân tuờng tầu từaa C1nh ph ô hay khâyg, ma \" cũng",
+      "cer": 0.3934,
+      "wer": 0.8571,
+      "confidence": 0.8251,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 61
+    },
+    {
+      "hf_index": 71,
+      "ground_truth": "hiệu hiệp sĩ.",
+      "prediction": "biện hiếp s",
+      "cer": 0.3846,
+      "wer": 1.0,
+      "confidence": 0.7957,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 13
+    },
+    {
+      "hf_index": 74,
+      "ground_truth": "những căn chòi tạm bợ sống qua ngày. Ngẫm sao mà thương thế! Đáng lẽ phải được",
+      "prediction": "nhông căn hàth tạm bị g ấy qna ngày Ngầni 10 Ma thung, thế! đóng lũ phả đạ,",
+      "cer": 0.3846,
+      "wer": 0.8824,
+      "confidence": 0.8053,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 78
+    },
+    {
+      "hf_index": 97,
+      "ground_truth": "như làm chạnh lòng tôi là có phải họ đã xả thân vì đại nghĩa để rồi gia đình,",
+      "prediction": "như lòm ch anh lòng ân là phả hị đâ xả khân Nà đhn 1gh đh 1à ga hh",
+      "cer": 0.3766,
+      "wer": 0.8421,
+      "confidence": 0.835,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 77
+    },
+    {
+      "hf_index": 99,
+      "ground_truth": "đã làm điều đó? Ba năm trôi qua, chắc hẳn đã hàng trăm, ngàn lần",
+      "prediction": "đừ bàn điểu H? Ba năn lận /ua, chặc hăn àhànyg tăm, agà hả",
+      "cer": 0.375,
+      "wer": 0.9333,
+      "confidence": 0.8594,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 64
+    },
+    {
+      "hf_index": 101,
+      "ground_truth": "chát, ngậm ngùi.",
+      "prediction": "chái,/ ngon ngh.",
+      "cer": 0.375,
+      "wer": 1.0,
+      "confidence": 0.8904,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 16
+    },
+    {
+      "hf_index": 75,
+      "ground_truth": "tôn vinh thì trái lại những con người ấy đã bị đẩy xuống đáy cùng của cuộc",
+      "prediction": "tôưnh thì trói bị nhữông bn ngưài ảy kà bị đấg vhấng đng cùng cmủư cạun",
+      "cer": 0.3649,
+      "wer": 0.8235,
+      "confidence": 0.7757,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 74
+    },
+    {
+      "hf_index": 92,
+      "ground_truth": "những sai phạm đó. Có như vậy niềm tin vào lẽ phải mới được khôi phục",
+      "prediction": "những ai làm đó. Có như vng mn lin Vúó kê phả món đc lkhôn phu,",
+      "cer": 0.3623,
+      "wer": 0.75,
+      "confidence": 0.8057,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 69
+    },
+    {
+      "hf_index": 100,
+      "ground_truth": "câu hỏi đó tự đến với họ hoặc đến từ người thân, bạn bè đi kèm sự chua",
+      "prediction": "cn hải dh lị đến ái h? hạặc đến bý nguà káng bạn bè đi kàn sụ chng",
+      "cer": 0.3571,
+      "wer": 0.7222,
+      "confidence": 0.8525,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 70
+    },
+    {
+      "hf_index": 64,
+      "ground_truth": "nhiều bạn đọc gọi đến bày tỏ sự chia sẻ, ủng hộ.",
+      "prediction": "nhiếi họm đạc pọ đên bày l sụ chianẽ, củng hộ",
+      "cer": 0.3542,
+      "wer": 0.9167,
+      "confidence": 0.8757,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 48
+    },
+    {
+      "hf_index": 90,
+      "ground_truth": "dương nào thiết thực hơn đối với anh Đại và những đồng nghiệp là xử lý ngay",
+      "prediction": "doáng chiết phc han vấn anh Đại và khungy đny Nghiep là xmử ly ngky",
+      "cer": 0.3467,
+      "wer": 0.7647,
+      "confidence": 0.8259,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 75
+    },
+    {
+      "hf_index": 94,
+      "ground_truth": "Phải là một câu chuyện đàng hoàng! Nhóm công nhân dũng cảm ấy gồm",
+      "prediction": "Phâ kà mật căn Chu yin àng hàng nham công nhâm dhâng lam ny gần",
+      "cer": 0.3385,
+      "wer": 1.0,
+      "confidence": 0.816,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 65
+    },
+    {
+      "hf_index": 98,
+      "ground_truth": "vợ con ly tán, thất nghiệp, lâm vào cảnh đời tan nát như thế sao! Vì sao họ",
+      "prediction": "vợ con hi lón 1Mắt nghệp, lầu và ảnh đải lan há/ khu th 1ao! Vì 1aoị\"",
+      "cer": 0.3333,
+      "wer": 0.8333,
+      "confidence": 0.7974,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 75
+    },
+    {
+      "hf_index": 80,
+      "ground_truth": "lâu ngày đến vậy? Tôi không phải là người trong lĩnh vực chuyên môn nhưng",
+      "prediction": "lên ngày đến ủng i khảy phải bà nguảa tang hinh mục chuyên mâni nhúng",
+      "cer": 0.3288,
+      "wer": 0.7333,
+      "confidence": 0.7287,
+      "exact_match": false,
+      "diacritic_only_line_error": false,
+      "char_len": 73
+    }
+  ],
+  "diacritic_only_line_examples": [
+    {
+      "hf_index": 29,
+      "ground_truth": "trong lĩnh vực đất đai và các công trình trọng điểm.",
+      "prediction": "trong lĩnh vực đất đái và các công trình trọng điểm.",
+      "cer": 0.0192,
+      "wer": 0.0909,
+      "confidence": 0.9365,
+      "exact_match": false,
+      "diacritic_only_line_error": true,
+      "char_len": 52
+    },
+    {
+      "hf_index": 45,
+      "ground_truth": "nhằm tháo gỡ sản xuất kinh doanh, đưa tốc độ tăng trưởng GDP trên địa",
+      "prediction": "nhằm tháo gỡ sản xuất kinh doanh, đưa tốc độ tăng trường GDP trên địa",
+      "cer": 0.0145,
+      "wer": 0.0667,
+      "confidence": 0.9429,
+      "exact_match": false,
+      "diacritic_only_line_error": true,
+      "char_len": 69
+    },
+    {
+      "hf_index": 125,
+      "ground_truth": "Ái Trực tiếp lời : Các nước đều áp dụng cơ chế tự thỏa thuận khi thu hồi",
+      "prediction": "Ái Trực tiếp lời : Các nước đều ập dụng cơ chế tự thoa thuận khi thu hồi",
+      "cer": 0.0278,
+      "wer": 0.1111,
+      "confidence": 0.9212,
+      "exact_match": false,
+      "diacritic_only_line_error": true,
+      "char_len": 72
+    },
+    {
+      "hf_index": 156,
+      "ground_truth": "Có tài nguyên sinh vật và khoáng sản phong phú, đa dạng, quý hiếm.",
+      "prediction": "Có tài nguyên sinh vật và khóáng sản phong phú, đa dạng, quý hiếm.",
+      "cer": 0.0152,
+      "wer": 0.0714,
+      "confidence": 0.9315,
+      "exact_match": false,
+      "diacritic_only_line_error": true,
+      "char_len": 66
+    },
+    {
+      "hf_index": 188,
+      "ground_truth": "tái cấu trúc các ngành công nghiệp.",
+      "prediction": "tái cẩu trức các ngành công nghiệp.",
+      "cer": 0.0571,
+      "wer": 0.2857,
+      "confidence": 0.9264,
+      "exact_match": false,
+      "diacritic_only_line_error": true,
+      "char_len": 35
+    }
+  ],
+  "predictions_csv": "D:\\handwritten regcogition\\outputs\\predictions\\cnn_ctc_test_greedy_predictions.csv",
+  "confusion_matrix_plot": "D:\\handwritten regcogition\\outputs\\plots\\cnn_ctc_test_greedy_confusion_matrix.png"
+}

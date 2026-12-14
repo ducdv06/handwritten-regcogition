@@ -1,0 +1,23 @@
+{
+  "engine": "vietocr_adapted",
+  "started_from": "D:\\handwritten regcogition\\models\\vietocr_finetuned\\best_vietocr.pth",
+  "weights_path": "D:\\handwritten regcogition\\models\\vietocr_adapted\\best_vietocr.pth",
+  "num_feedback_samples": 1,
+  "replay_hw_size": 18,
+  "replay_typed_size": 6,
+  "epochs": 6,
+  "lr": 8e-05,
+  "train_losses": [
+    0.6221,
+    0.6023,
+    0.5979,
+    0.5404,
+    0.538,
+    0.5376
+  ],
+  "feedback_cer_before": 0.0,
+  "feedback_cer_after": 0.0,
+  "val_replay_cer_before": 0.0438,
+  "val_replay_cer_after": 0.0465,
+  "elapsed_sec": 31.07
+}

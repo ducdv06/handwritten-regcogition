@@ -1,0 +1,108 @@
+# Cấu hình tập trung cho dự án Vietnamese Handwritten Text Recognition System
+# Có thể dễ dàng chuyển đổi giữa dataset mở (HenryBui/vietnamese_handwriting_line_ocr)
+# và dataset chính thức có kiểm duyệt (5CD-AI/VietHTR-Line) chỉ bằng cách sửa mục `data`.
+
+project:
+  name: "Vietnamese Handwritten Text Recognition System"
+  seed: 42
+  root_dir: "."
+
+data:
+  # Nguồn dữ liệu chính đang dùng (mở công khai trên Hugging Face, không cần duyệt form)
+  # Để chuyển sang VietHTR-Line sau khi được duyệt quyền: đổi thành "5CD-AI/VietHTR-Line"
+  dataset_name: "HenryBui/vietnamese_handwriting_line_ocr"
+  dataset_config: null
+  # Thư mục lưu dữ liệu & metadata cục bộ (tương đối với thư mục gốc dự án)
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  metadata_dir: "data/metadata"
+  # Nếu null: module download.py sẽ tự động phát hiện tên cột ảnh và cột nhãn thực tế
+  image_column: null
+  text_column: null
+  # Tỷ lệ tách validation từ tập train (giữ nguyên 100% tập test chính thức)
+  val_ratio: 0.10
+  # Lọc mẫu vi phạm điều kiện CTC hoặc ảnh/nhãn rỗng
+  min_text_length: 1
+  max_text_length: 200
+  min_image_width: 8
+  min_image_height: 8
+
+preprocessing:
+  # Chiều cao chuẩn hóa = 48px (gấp 1.5x so với 32px cổ điển) giữ rõ dấu chồng tầng tiếng Việt,
+  # đồng thời tại max_width=1024 (256 timesteps): 99.54% ảnh giữ nguyên 100% tỷ lệ khung hình
+  # và tốc độ huấn luyện nhanh gấp ~2x trên GTX 1650 (4 GB VRAM).
+  img_height: 48
+  max_width: 1024
+  min_width: 32
+  # Kênh màu: 1 (grayscale)
+  in_channels: 1
+  # Các bước tiền xử lý thử nghiệm có kiểm soát (có thể bật/tắt để so sánh thực nghiệm)
+  denoise_method: "none"        # none | gaussian | median | bilateral
+  apply_deskew: false           # EDA cho thấy dòng đã thẳng; bật chỉ khi ảnh đầu vào bị nghiêng
+  apply_crop: true              # Cắt viền thừa an toàn có đệm lề (margin) tránh mất dấu
+  crop_margin_y: 6
+  crop_margin_x: 10
+  invert_if_dark_bg: false      # Giữ phân bố cường độ gốc, chuẩn hóa mean/std
+  normalize_mean: 0.5
+  normalize_std: 0.5
+
+augmentation:
+  enabled: true                 # Chỉ áp dụng động on-the-fly cho tập train
+  prob: 0.65
+  max_rotation_deg: 1.2         # Góc xoay rất nhỏ để bảo toàn dấu thanh và ký tự ở 2 đầu dòng
+  max_translate_x: 0.004        # Dịch ngang tối đa ~4px/1000px để không cắt dấu câu đầu/cuối dòng
+  max_translate_y: 0.025
+  scale_range: [0.96, 1.02]
+  brightness_range: [0.85, 1.15]
+  contrast_range: [0.85, 1.15]
+  gaussian_noise_std: 0.02
+  elastic_prob: 0.20
+  elastic_alpha: 5.0
+  elastic_sigma: 3.0
+
+text:
+  unicode_form: "NFC"
+  blank_token: "<BLANK>"
+  blank_idx: 0
+  preserve_case: true
+  strip_whitespace: true
+  collapse_spaces: true
+
+model:
+  architecture: "crnn"
+  # Hỗ trợ: "bilstm" (chuẩn), "lstm" (1 chiều), "none" (CNN + CTC) để thử nghiệm đối chứng
+  rnn_type: "bilstm"
+  in_channels: 1
+  img_height: 48
+  cnn_out_channels: 512
+  rnn_hidden_size: 256
+  rnn_num_layers: 2
+  rnn_dropout: 0.25
+  feat_dropout: 0.20
+
+training:
+  # Tối ưu cho NVIDIA GTX 1650 (4 GB VRAM):
+  # Lưu ý thực nghiệm: GTX 1650 (Turing TU117) gây NaN ở FP16 autocast với cuDNN,
+  # và cudnn.benchmark=True gây chậm 35x trên batch chiều rộng động -> tắt cả hai để chạy tối ưu.
+  batch_size: 16
+  gradient_accumulation_steps: 2   # Effective batch size = 32
+  num_workers: 0                   # An toàn tối đa trên Windows + Hugging Face Arrow
+  pin_memory: true
+  epochs: 25
+  learning_rate: 0.0012
+  weight_decay: 0.0001
+  optimizer: "adamw"               # adam | adamw
+  scheduler: "onecycle"            # onecycle | reduce_on_plateau | cosine
+  grad_clip_norm: 5.0
+  use_amp: false                   # Tắt FP16 mặc định trên GTX 1650 để tránh NaN cuDNN
+  early_stopping_patience: 7
+  early_stopping_min_delta: 0.0005
+  save_dir: "models/crnn"
+  log_dir: "outputs/logs"
+  plot_dir: "outputs/plots"
+  prediction_dir: "outputs/predictions"
+  resume_from: null
+
+decoding:
+  method: "greedy"                 # greedy | beam_search
+  beam_width: 5

@@ -1,0 +1,101 @@
+{
+  "project": {
+    "name": "Vietnamese Handwritten Text Recognition System",
+    "seed": 42,
+    "root_dir": "."
+  },
+  "data": {
+    "dataset_name": "HenryBui/vietnamese_handwriting_line_ocr",
+    "dataset_config": null,
+    "raw_dir": "data/raw",
+    "processed_dir": "data/processed",
+    "metadata_dir": "data/metadata",
+    "image_column": null,
+    "text_column": null,
+    "val_ratio": 0.1,
+    "min_text_length": 1,
+    "max_text_length": 200,
+    "min_image_width": 8,
+    "min_image_height": 8
+  },
+  "preprocessing": {
+    "img_height": 48,
+    "max_width": 1024,
+    "min_width": 32,
+    "in_channels": 1,
+    "denoise_method": "none",
+    "apply_deskew": false,
+    "apply_crop": true,
+    "crop_margin_y": 6,
+    "crop_margin_x": 10,
+    "invert_if_dark_bg": false,
+    "normalize_mean": 0.5,
+    "normalize_std": 0.5
+  },
+  "augmentation": {
+    "enabled": true,
+    "prob": 0.65,
+    "max_rotation_deg": 1.2,
+    "max_translate_x": 0.004,
+    "max_translate_y": 0.025,
+    "scale_range": [
+      0.96,
+      1.02
+    ],
+    "brightness_range": [
+      0.85,
+      1.15
+    ],
+    "contrast_range": [
+      0.85,
+      1.15
+    ],
+    "gaussian_noise_std": 0.02,
+    "elastic_prob": 0.2,
+    "elastic_alpha": 5.0,
+    "elastic_sigma": 3.0
+  },
+  "text": {
+    "unicode_form": "NFC",
+    "blank_token": "<BLANK>",
+    "blank_idx": 0,
+    "preserve_case": true,
+    "strip_whitespace": true,
+    "collapse_spaces": true
+  },
+  "model": {
+    "architecture": "crnn",
+    "rnn_type": "none",
+    "in_channels": 1,
+    "img_height": 48,
+    "cnn_out_channels": 512,
+    "rnn_hidden_size": 256,
+    "rnn_num_layers": 2,
+    "rnn_dropout": 0.25,
+    "feat_dropout": 0.2
+  },
+  "training": {
+    "batch_size": 16,
+    "gradient_accumulation_steps": 2,
+    "num_workers": 0,
+    "pin_memory": true,
+    "epochs": 15,
+    "learning_rate": 0.0012,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "grad_clip_norm": 5.0,
+    "use_amp": false,
+    "early_stopping_patience": 7,
+    "early_stopping_min_delta": 0.0005,
+    "save_dir": "models/cnn_ctc",
+    "log_dir": "outputs/logs",
+    "plot_dir": "outputs/plots",
+    "prediction_dir": "outputs/predictions",
+    "resume_from": null
+  },
+  "decoding": {
+    "method": "greedy",
+    "beam_width": 5
+  }
+}

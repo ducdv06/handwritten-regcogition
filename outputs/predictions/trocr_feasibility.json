@@ -1,0 +1,15 @@
+{
+  "model_name": "microsoft/trocr-small-handwritten",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+  "gpu_total_vram_gb": 4.29,
+  "total_parameters": 61596672,
+  "encoder_parameters": 21960192,
+  "decoder_parameters": 39636480,
+  "encoder_type": "deit",
+  "decoder_type": "trocr",
+  "vietnamese_tokenizer_probe_input": "Tiếng Việt có dấu: đổi mới, trường học, nghệ thuật, Đắk Lắk.",
+  "vietnamese_tokenizer_probe_roundtrip": "Tiếng Việt có dấu: đổi mới, trường học, nghệ thuật, Đắk Lắk.",
+  "vietnamese_roundtrip_exact": true,
+  "token_count_for_probe": 42
+}

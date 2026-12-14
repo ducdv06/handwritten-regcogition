@@ -1,0 +1,9 @@
+﻿Model,CER (%),WER (%),Exact Line (%),Inference (ms/dòng),Training Time,Parameters
+"CNN + CTC (không RNN, 15 ep)",10.47,30.9,8.96,16.45,44.1 phút,"5,371,489"
+CRNN + LSTM 1 chiều + CTC (15 ep),9.81,28.68,11.44,19.52,64.6 phút,"6,645,089"
+"CRNN + BiLSTM + CTC (Greedy, 25 ep)",6.67,19.3,23.38,15.67,75.9 phút,"8,525,409"
+"CRNN + BiLSTM + CTC (Beam k=5, 25 ep)",6.58,18.93,23.88,26.68,75.9 phút,"8,525,409"
+TrOCR-Small (Pretrained Zero-shot),65.9,107.78,0.0,170.24,0 phút (Zero-shot; FT ~86p/ep),"61,596,672"
+"VietOCR Handwriting (Pretrained 60k dòng, Zero-shot UIT)",12.41,33.33,8.96,612.0,Pretrained (0.00% CER chữ in),~37M (ONNX FP16)
+"VietOCR General (vgg_transformer, Zero-shot UIT)",26.88,60.51,0.0,552.6,Pretrained (chuyên chữ in),~37M (PyTorch)
+"VietOCR Handwriting Fine-tuned (Mixed Replay, 8 ep)",9.47,23.49,17.91,660.2,"~89 phút GPU (8 ep, Mixed Replay)","37,650,217 (PyTorch)"

@@ -1,0 +1,237 @@
+{
+  "dataset_name": "HenryBui/vietnamese_handwriting_line_ocr",
+  "total_raw_rows": 7229,
+  "total_valid_lines": 7229,
+  "total_invalid_rows": 0,
+  "invalid_rate": 0.0,
+  "split_counts": {
+    "train": 6325,
+    "val": 703,
+    "test": 201
+  },
+  "total_characters": 489667,
+  "unique_characters_all": 161,
+  "unique_characters_train": 160,
+  "oov_chars_in_val_test": [
+    "Ă"
+  ],
+  "total_words": 113505,
+  "unique_words": 5418,
+  "char_length_stats": {
+    "min": 2.0,
+    "p05": 23.0,
+    "median": 71.0,
+    "mean": 67.74,
+    "std": 18.49,
+    "p95": 90.0,
+    "p99": 99.0,
+    "max": 158.0
+  },
+  "word_length_stats": {
+    "min": 1.0,
+    "p05": 5.0,
+    "median": 16.0,
+    "mean": 15.7,
+    "std": 4.46,
+    "p95": 21.0,
+    "p99": 24.0,
+    "max": 35.0
+  },
+  "image_width_stats": {
+    "min": 2048.0,
+    "p05": 2048.0,
+    "median": 2048.0,
+    "mean": 2048.0,
+    "std": 0.0,
+    "p95": 2048.0,
+    "p99": 2048.0,
+    "max": 2048.0
+  },
+  "image_height_stats": {
+    "min": 72.0,
+    "p05": 113.0,
+    "median": 152.0,
+    "mean": 184.2,
+    "std": 141.14,
+    "p95": 358.6,
+    "p99": 901.16,
+    "max": 2290.0
+  },
+  "aspect_ratio_stats": {
+    "min": 0.89,
+    "p05": 5.71,
+    "median": 13.47,
+    "mean": 13.12,
+    "std": 3.54,
+    "p95": 18.12,
+    "p99": 20.22,
+    "max": 28.44
+  },
+  "image_modes": {
+    "L": 7229
+  },
+  "vietnamese_diacritics": {
+    "total_chars": 489667,
+    "total_accented_chars": 106918,
+    "accented_char_ratio": 0.2183,
+    "lines_with_diacritics_ratio": 0.9981,
+    "tone_distribution": {
+      "Ngang (không dấu thanh)": 73801,
+      "Sắc (´)": 23724,
+      "Huyền (`)": 20207,
+      "Nặng (.)": 17911,
+      "Hỏi (̉)": 10615,
+      "Ngã (~)": 5009
+    },
+    "special_letter_distribution": {
+      "ê / Ê": 12464,
+      "ô / Ô": 11638,
+      "ư / Ư": 11604,
+      "đ / Đ": 10300,
+      "ơ / Ơ": 10041,
+      "â / Â": 8868,
+      "ă / Ă": 3133
+    },
+    "top_accented_chars": {
+      "đ": 9439,
+      "à": 7995,
+      "ư": 6750,
+      "á": 4931,
+      "ô": 4193,
+      "ế": 3259,
+      "ó": 3008,
+      "ạ": 2956,
+      "ả": 2855,
+      "ộ": 2854,
+      "ờ": 2735,
+      "ệ": 2716,
+      "ấ": 2613,
+      "â": 2538,
+      "ê": 2520,
+      "ớ": 2439,
+      "ố": 2281,
+      "ì": 2080,
+      "ề": 1953,
+      "ị": 1901,
+      "ể": 1721,
+      "ơ": 1721,
+      "ủ": 1680,
+      "ợ": 1655,
+      "ậ": 1649,
+      "ã": 1412,
+      "ầ": 1398,
+      "ự": 1350,
+      "ở": 1346,
+      "ă": 1186,
+      "ứ": 1181,
+      "ú": 1160,
+      "í": 1117,
+      "ồ": 1034,
+      "ụ": 1028,
+      "ữ": 1003,
+      "ừ": 901,
+      "Đ": 861,
+      "ọ": 837,
+      "ò": 800
+    },
+    "unique_accented_chars": 86
+  },
+  "ctc_feasibility": [
+    {
+      "img_height": 32,
+      "max_width": 512,
+      "max_timesteps": 128,
+      "ctc_valid_ratio": 0.97925,
+      "width_clipped_ratio": 0.17444,
+      "num_ctc_violations": 150
+    },
+    {
+      "img_height": 32,
+      "max_width": 768,
+      "max_timesteps": 192,
+      "ctc_valid_ratio": 0.97925,
+      "width_clipped_ratio": 0.00083,
+      "num_ctc_violations": 150
+    },
+    {
+      "img_height": 32,
+      "max_width": 1024,
+      "max_timesteps": 256,
+      "ctc_valid_ratio": 0.97925,
+      "width_clipped_ratio": 0.0,
+      "num_ctc_violations": 150
+    },
+    {
+      "img_height": 32,
+      "max_width": 1280,
+      "max_timesteps": 320,
+      "ctc_valid_ratio": 0.97925,
+      "width_clipped_ratio": 0.0,
+      "num_ctc_violations": 150
+    },
+    {
+      "img_height": 48,
+      "max_width": 512,
+      "max_timesteps": 128,
+      "ctc_valid_ratio": 0.99751,
+      "width_clipped_ratio": 0.81796,
+      "num_ctc_violations": 18
+    },
+    {
+      "img_height": 48,
+      "max_width": 768,
+      "max_timesteps": 192,
+      "ctc_valid_ratio": 0.99765,
+      "width_clipped_ratio": 0.17444,
+      "num_ctc_violations": 17
+    },
+    {
+      "img_height": 48,
+      "max_width": 1024,
+      "max_timesteps": 256,
+      "ctc_valid_ratio": 0.99765,
+      "width_clipped_ratio": 0.00456,
+      "num_ctc_violations": 17
+    },
+    {
+      "img_height": 48,
+      "max_width": 1280,
+      "max_timesteps": 320,
+      "ctc_valid_ratio": 0.99765,
+      "width_clipped_ratio": 0.00028,
+      "num_ctc_violations": 17
+    },
+    {
+      "img_height": 64,
+      "max_width": 512,
+      "max_timesteps": 128,
+      "ctc_valid_ratio": 0.99876,
+      "width_clipped_ratio": 0.9134,
+      "num_ctc_violations": 9
+    },
+    {
+      "img_height": 64,
+      "max_width": 768,
+      "max_timesteps": 192,
+      "ctc_valid_ratio": 0.99889,
+      "width_clipped_ratio": 0.69539,
+      "num_ctc_violations": 8
+    },
+    {
+      "img_height": 64,
+      "max_width": 1024,
+      "max_timesteps": 256,
+      "ctc_valid_ratio": 0.99889,
+      "width_clipped_ratio": 0.17444,
+      "num_ctc_violations": 8
+    },
+    {
+      "img_height": 64,
+      "max_width": 1280,
+      "max_timesteps": 320,
+      "ctc_valid_ratio": 0.99889,
+      "width_clipped_ratio": 0.01148,
+      "num_ctc_violations": 8
+    }
+  ]
+}

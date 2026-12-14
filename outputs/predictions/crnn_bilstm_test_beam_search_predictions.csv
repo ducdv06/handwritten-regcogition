@@ -1,0 +1,202 @@
+﻿hf_index,ground_truth,prediction,cer,wer,confidence,exact_match,diacritic_only_line_error,char_len
+0,BẢN CHẤT CỦA THÀNH CÔNG,BẢN CHẤT CỦA THÀNH CÔnG,0.0435,0.2,0.9835,False,False,23
+1,Đã bao giờ bạn tự hỏi thành công là gì mà bao kẻ bỏ cả cuộc đời mình theo đuổi? Phải chăng,Hã bao giờ bạn tự hỏi thành công là gì mà bao kẻ bỏ cả cuộc đời mình theo đưổi? Phải chẳng,0.0333,0.1364,0.9816,False,False,90
+2,"đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết? Hay đó là cách nói","đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiếtở Hay đó bà cách nói.",0.0333,0.1429,0.9903,False,False,90
+3,"khác của từ thành đạt, nghĩa là có được một cuộc sống giàu sang, được mọi người nể phục?","khác của từ thành đạt, nghĩa là có được cuộc sống giầu sang, đưc mọi người nể phục?",0.0682,0.1579,0.9862,False,False,88
+4,Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.,Vậy thì bạn hãy dành chứt thời gian để lặng mình suy ngẫm.,0.0172,0.0769,0.984,False,True,58
+5,Cuộc sống sẽ chỉ cho bạn có những người thành đạt được thành công theo một cách giản dị đến bất,Cộc sống sẽ chỉ cho bạn có những người thành đạt được thành ông theo một cách giản dị đến bái,0.0421,0.1429,0.9667,False,False,95
+6,ngờ,ngờ,0.0,0.0,0.995,True,False,3
+7,"Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những món ăn mẹ thích nhân","Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những món ăn mẹ thích nhân",0.0,0.0,0.9907,True,False,89
+8,"ngày 8 - 3. Món canh có thể hơi mặn, món cá sốt đáng lẽ phải có màu đỏ sậm thì lại ngả sang","ngày 8 - 3. Món canh có thể hơ mặn, mn cá sốt đáng lẽ phải có màu đó vận thì lại ngả sang",0.0549,0.1667,0.9527,False,False,91
+9,"màu... đen cháy. Nhưng nhìn mâm cơm, mẹ vẫn cười. Bởi vì hai bố con không thể thành","nài.. đen cháy. Nhưng nhìn mâm cơm, mẹ vẫn cười : Bởi vì hai bố cmn không thể thành",0.0723,0.2222,0.9468,False,False,83
+10,"công trên "" chiến trường "" bếp núc, nhưng lại thành công khi tặng mẹ "" đoá hồng "" của tình yêu.","công trên "" chiến trờng ""bếp núc, nhưng lại thành công khi tặng mục"" đáo tồng "" của tình yên.",0.0842,0.3636,0.9174,False,False,95
+11,"Một món quà ý nghĩa hơn cả những món quà quý giá, hạnh phúc ấy long lanh in trong mắt","một món già ý nghĩa hơn cả nhưng mn quà quý giá, hạnh phúc ấy hang kinh a tuynất",0.2,0.45,0.8804,False,False,85
+12,mẹ.,mẹ.,0.0,0.0,0.9998,True,False,3
+13,"Thành công còn là hình ảnh một cậu bé bị dị tật ở chân, không bao giờ đi lại bình thường","Thành công còn là hình ảnh một cậu bé bị dị tật ở chân, không bao giờ đi lại bình tường",0.0114,0.0476,0.9881,False,False,88
+14,"được. Từ nhỏ cậu đã nuôi ước mơ trở thành cầu thủ bóng đá. Sau bao nỗ lực khổ luyện, cậu","được. Từ nhỏ cậu đã nuôi ước mô trở thành cầu thủ báng đá. Sau bao rỗ lực khổ luyện, cậu",0.0341,0.1429,0.9796,False,False,88
+15,"bé trở thành cầu thủ dự bị trong một đội bóng nhỏ, và chưa bao giờ được chính thức ra sân.","bá trờ thành cầu thủ dự bị trong một đội bóng nhỏ, và chưa bao giờ được chính thức ra sân.",0.0222,0.0952,0.9903,False,False,90
+16,"Nhưng đó không phải là thất bại. Trái lại, thành công đã nở hoa khi cậu bé năm xưa, với bao","Nhưng đó không phải là thất bại. Trái lại, thành công đã nổ boa khi cậu ké năn tưa, với bao",0.0549,0.2381,0.9744,False,False,91
+17,"nghị lực và quyết tâm, đã chiến thắng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.","nghị lực và quyết tâm, đã chiến thắng hoàn cảnh để theo đưổi ước mơ từ ngày thờ bé.",0.0241,0.1053,0.9706,False,True,83
+18,"Thành công ấy, liệu có mấy người đạt được?","Thành công ấy, liệu có mấy người đạt được?",0.0,0.0,0.9966,True,False,42
+19,"Sau mỗi mùa thi đại học, có bao "" sĩ tử "" buồn rầu khi biết mình trở thành "" sĩ tử "". Hai bảy điểm,","Sau mỗi mùa thi đại học, có bao "" ĩ tử "" buồn rầu khi biết mình trở thành sĩ tử "". Hai bảy điểm,",0.0303,0.0769,0.9837,False,False,99
+20,cao thật đấy. Nhưng cao mà làm gì khi NV1 lấy tới hai bảy phẩy năm? Đó thật ra không phải,cao thật đấy. Nhưng cao mài làm gì khi NV1 lấy tới hai bảy phẩy năm? tó trật ra không phải,0.0337,0.1429,0.9537,False,False,89
+21,"là thất bại, chỉ là khi thành công - bị - trì - hoãn mà thôi. Cuộc sống vẫn chào đón họ với","là thất bại, chỉ là khi thành công - bị - tì - hoãn mà thôi. Cuộc sống vẫn chào đón bọ với",0.022,0.087,0.9884,False,False,91
+22,"NV2, NV3. Quan trọng là họ đã nỗ lực hết sức để khẳng định mình. Đó là ý nghĩa vẹn nguyên","NV2, NV3. Quan trọng là họ đã nỗ lực hết sức để khẳng định mình. Đó là ý nghĩa vạn nguyên",0.0112,0.0476,0.9842,False,False,89
+23,"của các kỳ thi, và cũng là bản chất của thành công.","của các kỳ thi, và cũng là bản chất của thành công.",0.0,0.0,0.9959,True,False,51
+24,Chương trình hành động thực hiện Nghị quyết trung ương 9 - khóa IX của Đảng bộ,Chương trình hành động thực hiện Nghị quyết trung ương 9. khóa X của Đảng bộ,0.0385,0.1765,0.9611,False,False,78
+25,"TP.HCM Về xây dựng Đảng : tiếp tục chỉ đạo mạnh mẽ, có hiệu quả cuộc vận động xây","TP.HCM về xây dựng Đảng : tiếp tục chỉ đạo mạnh mẽ, có hiệu quả cuộc vận động rây",0.0247,0.1053,0.9811,False,False,81
+26,"dựng chỉnh đốn Đảng theo tinh thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục","dịng chỉnh đón Đảng theo tinh thần nghị quyết trung ương 6 (lần 2). Theo đó, tip tụ",0.0471,0.2222,0.9461,False,False,85
+27,thực hiện việc kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bộ - công,thực hiện việc xê khai nhà đất rà cơ sở sản xuất kinh doanh của cán lộ - công,0.039,0.1579,0.9513,False,False,77
+28,"chức; tăng cường thanh kiểm tra những nơi có dấu hiệu vi phạm, đặc biệt","chắc ; tăng cường thanh kiểm tra những nơi có đấu hiệu vi phạm, đặc biệt",0.0423,0.2,0.9742,False,False,71
+29,trong lĩnh vực đất đai và các công trình trọng điểm.,trong lĩnh vực đất đái và các công trình trọng điểm.,0.0192,0.0909,0.9882,False,True,52
+30,Xử lý nghiêm minh theo pháp luật và kỷ luật của Đảng những người có hành,Xử lý nghiêm minh theo pháp luật và kỷ luật của Đảng những người có hàm,0.0278,0.0625,0.9919,False,False,72
+31,vi sai trái và những người bao che. Thực hiện tốt các quy định đối với cán bộ lãnh,vi sai trái và những người bao che. Thực hiện tốt các qui định đối với cán lộ lãnh,0.0244,0.1053,0.9867,False,False,82
+32,"đạo, quản lý để xảy ra tham nhũng, tiêu cực ở cơ quan, đơn vị. Kiện toàn và","đạo, quản lý để xảy ra tham nhũng, tiêu cực ở cơ quan, đơn vị. Kiện toàn và",0.0,0.0,0.9919,True,False,75
+33,tăng cường sức chiến đấu của tổ chức cơ sở Đảng. Tiếp tục đổi mới và nâng,tăng cường sức chiến đấu của tổ chức cơ sở Đảng. Tiếp tục đổi mái và nâng,0.0137,0.0588,0.9894,False,False,73
+34,cao công tác cán bộ. Tiếp tục đổi mới phương thức lãnh đạo của cấp ủy,cao công tác cán bộ. Tiếp tục đổi nới phương thức lãnh đạo của cấp ủy,0.0145,0.0625,0.989,False,False,69
+35,Đảng theo phương châm hướng mạnh về cơ sở.,Đảng theo phương châm hướng mạnh về cơ sở.,0.0,0.0,0.9985,True,False,42
+36,"Về cải cách hành chính : Tập trung chấn chỉnh mạnh hơn nữa kỷ cương, kỷ luật trong","Về cải cách hành chính : Tập trung chấn chỉnh mạnh hơn nữa kỷ cương, kỷ liệt trong",0.0244,0.0556,0.9874,False,False,82
+37,"bộ máy hành chính, nâng cao tinh thần trách nhiệm và ý thức kỷ luật của CB - CC,","bộ máy hành chính, nâng cao tinh thần trích nhiệm và ý thức kỷ luật của CBS",0.0875,0.2105,0.9699,False,False,80
+38,"nhất là trên lĩnh vực nhà đất, đầu tư, kinh doanh, trật tự xây dựng và","nhất là trên lĩnh vực nhà đất, đầu tư, kinh Đoanh, trật tự xây dựng và",0.0143,0.0625,0.9923,False,False,70
+39,"giải quyết khiếu nại, tố cáo. Xây dựng hoàn thiện hệ thống các qui trình","giải quyết khiếu nại, tố cáo. Xây dựng hoàn thiện hệ thống các quy trình",0.0139,0.0667,0.9842,False,False,72
+40,"thủ tục hành chính. Kiên quyết chấn chỉnh bộ máy hành chính các cấp,",thủ tục hành chính. Kiên quyết thấn chỉnh bộ máy hành chính các cấp,0.0294,0.1429,0.9972,False,False,68
+41,"nhanh chóng khắc phục tình trạng quan liêu, cửa quyền, hách dịch.","nhanh chóng khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",0.0,0.0,0.9934,True,False,65
+42,"Xây dựng và phát triển đội ngũ CB - CC có chất lượng chuyên môn cao, có phẩm","Xây dựng và phát triển đội ngũ (B - Cê có chất lượng chuyên môn cao, có phẩm",0.0263,0.1111,0.9785,False,False,76
+43,"chất, đạo đức. Kiểm tra, xử lý kiên quyết các vụ tham nhũng, lãng phí,","chất, đạo đức. Kiểm tra, xử ký kiên quyết các vự tham nhũng, lãng phí,",0.0286,0.1333,0.9925,False,False,70
+44,làm thất thoát tài sản nhà nước... Về kinh tế : Tập trung mọi nỗ lực,làm thất thoát tài sản nhà nước.... Về kinh tế : tập trung mọi nỗ lực,0.0294,0.125,0.9934,False,False,68
+45,"nhằm tháo gỡ sản xuất kinh doanh, đưa tốc độ tăng trưởng GDP trên địa","nhằm tháo gỡ sản xuất kinh doanh, đưa tốc độ tăng trường GPP trên địa",0.029,0.1333,0.9849,False,False,69
+46,bàn TP đạt 12% năm 2004 và trên 12% năm 2005. Phát triển nhanh,bàn TP đạt 12% năm 2004 và trên 12% năm 20Đ5. Phát triển nhang,0.0323,0.1429,0.9876,False,False,62
+47,"các ngành dịch vụ, tái cấu trúc các ngành công nghiệp.","các ngành dịch vụ, tái cấu trác các ngành công nghiệp.",0.0185,0.0909,0.9947,False,False,54
+48,Tiếp tục nhân rộng các mô hình huy động vốn đầu tư. Tập trung khai thác,"Tiếp tục nhân rộng các mô hình, huy động vốn đầu tư. Tập trung khai thác",0.0141,0.0625,0.9923,False,False,71
+49,các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa doanh,các nguồn vốn cho ngân sánh. Tổng kết quá trình cổ phần hóa doanh,0.0154,0.0714,0.9907,False,False,65
+50,nghiệp nhà nước và việc tổ chức sắp xếp lại doanh nghiệp nhà nước.,"nghiệp nhà nước và việc tổ chức, sắp xếp lại doanh nghiệp nhà nước.",0.0152,0.0714,0.998,False,False,66
+51,Triển khai quyết định của TP về một số chính sách ưu đãi đối với,Triển khai quyết định của TP về một số chính sách du đãi đối vài.,0.0469,0.1333,0.9781,False,False,64
+52,các dự án có vốn đầu tư nước ngoài. Rà soát lại chương,các dự án có vốn đầu tư nước ngoài. Rà soát lại các chương,0.0741,0.0769,0.9912,False,False,54
+53,trình hội nhập kinh tế của TP. Về văn hóa - xã hội : đẩy mạnh xã,trình hội nhập kinh tế của TP. Về văn hóa - xã hộii đẩy manh xã,0.0469,0.1765,0.9899,False,False,64
+54,"hội hóa, phát triển xã hội học tập, ưu tiên đầu tư ngân sách","hội hóa, phát triển xã hội học tập, ku tiên đầu tư ngân sách",0.0167,0.0714,0.9941,False,False,60
+55,cho giáo dục - đào tạo.,cho giáo dục - đào tạo.,0.0,0.0,0.9976,True,False,23
+56,Nâng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh dịch vụ,Nàng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh dịch vụ,0.0141,0.0625,0.9908,False,True,71
+57,"văn hóa; khắc phục những sơ hở, tiêu cực trong quản lý và hoạt động","văn hóa, khắc phục những sơ hở, tiều cực trong quản lý và hoạt động",0.0299,0.1333,0.9844,False,False,67
+58,văn hóa. Tiếp tục tập trung nguồn lực cho chương trình 3 giảm...,văn hóa. Tiếp tục tập trung nguồn lực cho đương trình 3 giảm....,0.0469,0.1538,0.9884,False,False,64
+59,"Viết tiếp về vụ anh Trương Xuân Đại. Ngay từ khi tờ báo có bài "" Số phận của","Viết tiếp về vụ anh Trương Xuân Đại. Ngay vừ khi t bao "" Số phên của",0.1447,0.3158,0.943,False,False,76
+60,"những người nói lên sự thật "" phát hành, nhiều bạn đọc đã bày tỏ sự chia sẻ,","những người nớu lên sự thật "" phát hành, nhiều lạn đạc đã bàng tỏ sự chia sẽ,",0.0921,0.2778,0.9797,False,False,76
+61,ủng hộ anh Trương Xuân Đại. Một bạn đọc 67 tuổi ở Q.11 đến gửi tặng anh Trương,ưng hộ anh Trương Xuân Đại. Mật lạm đạc 67 truôi ở 2 1 đến gử tặng anh Trung,0.1667,0.5,0.9283,False,False,78
+62,"Xuân Đại 150.000 đồng, một cô gái tên Nhung ở Tân Bình gửi tặng 100.000 đ,","Xuân Đại 150.000 đồng, mạt cô giái lên Nhang ở Tân Bình guải lặng 100.0001,",0.1216,0.5,0.9558,False,False,74
+63,một thanh niên tên Hà đến gửi 200.000 đ. Sau đó nữa là rất,mặt thanh nuên tên Hà đến quả 200.0001. Sau đó mừa là lấp,0.1897,0.5,0.959,False,False,58
+64,"nhiều bạn đọc gọi đến bày tỏ sự chia sẻ, ủng hộ.","nhiếu hạn đạc gọc đến bỳ lỏ vự chia sê, cũng hộ",0.25,0.8333,0.9441,False,False,48
+65,Ban biên tập báo Tuổi Trẻ cũng quyết định gửi tặng nhóm công nhân,"Ban liên tập, bao Tuổi Tẻ cũng quyết đnh quả lặng nhám công nhân",0.1538,0.5714,0.9693,False,False,65
+66,đã tố cáo tiêu cực ở đường liên cảng A5 10 triệu đồng. Đừng để người dân,để tố áo triển củc ở đường tiên cảng A5 10 tuận đồng. Đùng để nguài dân,0.1944,0.4706,0.9479,False,False,72
+67,"đặt cược cho niềm tin! Qua báo chí, bản thân tôi đã được biết về việc tố cáo những","đặc cược cho niềm lin! Qua báo chí, bản thân lân đã hiết về vệc tô iao những",0.1829,0.4211,0.9554,False,False,82
+68,"sai phạm của công rình đường liên cảng A5 mấy năm trước đây, nhưng nay","sai phạm của công sình đường liên cảng A5 mấy năm lước đảy, nhưng nay",0.0571,0.2,0.9505,False,False,70
+69,mới biết việc làm dũng cảm và tốt đẹp đó đã mang đến bao hệ lụy phiền phức,mái lưct việc lm cúng con và tất đẹp đã mang đến bao hệ luy phân phúc,0.2297,0.5556,0.9388,False,False,74
+70,"cho những người trong cuộc, những người mà theo tôi vô cùng xứng đáng với danh","cho ngoài trong muộc, những người mà kho bân vỏ cũng xứng đng rá danh",0.2564,0.5625,0.9255,False,False,78
+71,hiệu hiệp sĩ.,biện hiệp sẽ,0.3077,0.6667,0.9292,False,False,13
+72,"Thế nhưng những hiệp sĩ ấy giờ ra sao? Người thì lang thang, phiêu bạt, kẻ thì","Thế nhung những hiệp sà ây giờ la rao? Nguan thì lang thang, phia bạt, kẻ thì",0.1282,0.4118,0.9472,False,False,78
+73,"vợ bỏ, kẻ thì cày ải trên những con đường đô thị để lượm ve chai, phải tá túc trong","vợ bỏ, hẻ thỉ càng ải tuân con đuàng đô chị để luám ve cha, phải tá túc trong",0.2169,0.45,0.9296,False,False,83
+74,những căn chòi tạm bợ sống qua ngày. Ngẫm sao mà thương thế! Đáng lẽ phải được,"nhông căn chànt tạm bị sấy qua ngày Ngồn sao mã thung, thế! đóng lẽ phải chạc",0.2564,0.5882,0.9355,False,False,78
+75,tôn vinh thì trái lại những con người ấy đã bị đẩy xuống đáy cùng của cuộc,tiunh thì trại bị những cạn ngưài cấy thà bị đẩy xuống đây cùng của cuc,0.2297,0.5882,0.8876,False,False,74
+76,"sống! Cũng may mà anh Đại đã thắng kiện, đó chắc là một niềm an ủi và","sáng: cũng may mà anh Đại đã khăng hiện, đó chắc là niểm con cả và",0.2174,0.4706,0.9733,False,False,69
+77,"là một khẳng định để anh và các đồng nghiệp, người thân tin rằng các","là khẳng định để anh m các đồng nghiệp, nguờin chân lin rằng cé",0.1765,0.4,0.9293,False,False,68
+78,anh không đơn độc trong việc theo đuổi niềm tin về lẽ phải của mình.,anh không đon độc trong việc thu dưt hiền tin cừ là phải của mình.,0.1765,0.4,0.9372,False,False,68
+79,"Lại nữa, khi thanh tra đã xác định sai phạm sao không xử lý mà để "" ngâm ""","Lai mừa, khi thanh tra đã xác định sai pham rao không xử lý mà để ngâm",0.1216,0.3158,0.9737,False,False,74
+80,lâu ngày đến vậy? Tôi không phải là người trong lĩnh vực chuyên môn nhưng,"Lên ngày ấn cng) của khôảng phả là nguàn rung bình sục chuyên mâng nhưng""",0.3562,0.8,0.8387,False,False,73
+81,có thể hình dung công trình đường liên cảng A5 chắc là nhằm phục vụ hoạt động của,"có thì hình Dung công trình điền liên cảng A5 chắc nhằn phục vu hoạ, động của",0.1358,0.3889,0.9458,False,False,81
+82,các nhà đầu tư trong Khu chế xuất Tân Thuận. Vậy thì khi không khắc phục ngay,các nhà đầu cư trong khu chí xuối tôn thuân. Vậy thì không khắt phục ngay,0.1818,0.4706,0.923,False,False,77
+83,"mà còn để con đường xuống cấp thê thảm, có phải là góp thêm phần","mà còn để con đoờng xuống cấp khỉ than, có phảil góp khim phần",0.1406,0.4,0.9284,False,False,64
+84,"làm xấu đi môi trường đầu tư của thành phố hay không, và cũng","làn xúứ đi mài uờng đều tử của Chành phố hay không, và cũng",0.1639,0.5,0.882,False,False,61
+85,đồng nghĩa với việc mất đi bao nhiêu cơ hội làm việc và cải thiện cuộc sống,đầy nghĩa với việc mắi đi bao nhiêu có hại làm việc và cải khiên cuộc sáng,0.1333,0.3529,0.9195,False,False,75
+86,của người lao động - đồng bào - hay không?,của người bao đông - đồng bào - hny không?,0.0714,0.3,0.9731,False,False,42
+87,"Chúng ta "" hoan nghênh và biểu dương những việc làm tốt của công nhân","chúng la "" hoan nghênh và tiển "" cuang những việc làmn tất của công nhân",0.1594,0.4667,0.9508,False,False,69
+88,"xây dựng trong việc thông tin, phản ánh sai phạm của công trình đường",xây dựng trong việc thảng simng phải ánh Hai pham của công trình đường,0.1014,0.3571,0.9481,False,False,69
+89,"liên cảng A5 "", nhưng chắc là không có hình thức hoan nghênh và biểu","kiên cảng A5 "", phng chặc bà không có hình Thái t hạn nghiệnh và buán",0.25,0.6,0.934,False,False,68
+90,dương nào thiết thực hơn đối với anh Đại và những đồng nghiệp là xử lý ngay,doáng chiết phực han vớn anh Đại và nhng đầy nghip là xử lýy ngay,0.2667,0.6471,0.9194,False,False,75
+91,những sai phạm (đã rõ mười mươi) và có biện pháp hữu hiệu khắc phục,những rai pham (dã rõ mưa mướn) và có liện pháp biểu biển khắc phục,0.209,0.5333,0.9422,False,False,67
+92,những sai phạm đó. Có như vậy niềm tin vào lẽ phải mới được khôi phục,"những rai làm đó. có như vôny mền lin vno lê phả ln ba đc khcôg puhu,",0.3768,0.875,0.8848,False,False,69
+93,và người dân sẽ không còn phải đặt cược cho niềm tin của mình.,vả người dâi sẽ không còn phả đột cước cho cuẫn lin cna mình,0.1935,0.6429,0.936,False,False,62
+94,Phải là một câu chuyện đàng hoàng! Nhóm công nhân dũng cảm ấy gồm,"Phải là mặt cân chuyện doàng hoàng , kham công nhân dùng cảm "" ấy yần",0.2154,0.6429,0.9287,False,False,65
+95,20 người vậy mà hầu như nay đã lang bạt hết. Chỉ còn anh Đại và bốn,20 nguài vậy mà hầu như aay đã lny hạt hết. Chỉ Can anh Đại vàn bất,0.1642,0.4118,0.9372,False,False,67
+96,"người khác. Thân phận, cuộc sống của họ là bi đát, và điều mỉa mai cũng","người Phác. Thân phận, luộc sống của họ hi đó, gã điều nưa mai cũng",0.169,0.4375,0.8949,False,False,71
+97,"như làm chạnh lòng tôi là có phải họ đã xả thân vì đại nghĩa để rồi gia đình,",nhu lòm ch anh làng lân là phả họ đã xả khâi và đan kghía để rồi ga tinh,0.2987,0.7368,0.912,False,False,77
+98,"vợ con ly tán, thất nghiệp, lâm vào cảnh đời tan nát như thế sao! Vì sao họ","Vợ con li lớn thất nghiệp, lần vào cảnh đời lạnhkt khu thê taoi về 1o hị",0.2933,0.6667,0.9084,False,False,75
+99,"đã làm điều đó? Ba năm trôi qua, chắc hẳn đã hàng trăm, ngàn lần","để làn điều Đợ? Ba năm bện qua, chắc hẳn đã hàng tăm, ngàn hỏ",0.1875,0.4,0.9444,False,False,64
+100,"câu hỏi đó tự đến với họ hoặc đến từ người thân, bạn bè đi kèm sự chua",cân hải ch tị đến với hộ hoặc đến hi nguà khàng bạn bè đi làm sự chang,0.2714,0.5556,0.9011,False,False,70
+101,"chát, ngậm ngùi.","chát, ngộn ngi.",0.1875,0.6667,0.9394,False,False,16
+102,"Và hôm nay, chúng ta cũng cần hỏi câu hỏi này với chính mình.","vã hảm nay, chúng bcũng cần hải cân hản ày với chính mình.",0.1803,0.5714,0.9385,False,False,61
+103,Thứ trưởng Bộ Tài nguyên & môi trường Đặng Hùng Võ tâm đắc với,Thứ trưởng Bộ tài nguyên và môi trường Đặng Hùng Võ tâm đắc với,0.0484,0.1429,0.9904,False,False,62
+104,"cơ chế "" khuyến khích nhà đầu tư thỏa thuận với người sử dụng đất để nhận","cơ chế "" khuyến khích nhà đầu tư thỏa thuận vớn người sử đất để nhiậm",0.1096,0.1765,0.986,False,False,73
+105,"chuyển nhượng hoặc thuê quyền sử dụng đất, nhận góp vốn bằng quyền sử","chuyển nhượng hoặc thuê quyền sử chụng đất, nhậu góp vốn bằng quyền sử",0.0435,0.1429,0.9932,False,False,69
+106,"dụng đất... "" Nhưng tại hội nghị hôm qua, tiếng nói từ các sở tài nguyên","dụng đất... "" Nhưng tại hội nghị hôm qua, tiếng nói từ các sở tài nguyên",0.0,0.0,0.991,True,False,72
+107,"& môi trường lại đều đồng thanh "" loại bỏ "" điều khoản này ra khỏi dự thảo.","và môi trường lại điều hành "" loại bỏ "" điều khoản này ra khỏi dư thảo.",0.1467,0.2778,0.9925,False,False,75
+108,Giám đốc Sở Tài nguyên & môi trường Hải Phòng Chu Minh Tuấn cho,Giám đốc Sở tài nguyê và môi trường Hải Phòng Chu Minh Tuấn cho,0.0635,0.2143,0.9892,False,False,63
+109,"biết thành phố cảng từng áp dụng cơ chế "" thỏa thuận "" trong một số","biết thành phố cảủng từng áp dụng cơ chế "" thỏa thuận "" trong một số",0.0149,0.0625,0.9883,False,False,67
+110,"rất ít trường hợp, vậy mà đã gây phản ứng theo kiểu dây chuyền khá","rát ít trường hợp, vậy mà đã gây phản vửg Theo kiểu dây chuyền khả",0.0758,0.2667,0.9798,False,False,66
+111,"mạnh : anh này nhận tiền rồi quay lại đòi nữa, anh kia thỏa thuận","mạnh : anh này nhận tiền rồi quay lại đòi nữa, anh kia thỏa thuận",0.0,0.0,0.9898,True,False,65
+112,xong quay ra đòi thỏa thuận lại...,xong quay ra đòi thỏa thuận lại...,0.0,0.0,0.9985,True,False,34
+113,"Chưa kể để doanh nghiệp và người dân "" nói chuyện "" với nhau như","chưa kể để doanh nghiệp và người dân "" nải chuyện "" với nhau như",0.0312,0.1333,0.9914,False,False,64
+114,"vậy, quyền của cơ quan quản lý nhà nước sẽ mất đi. "" Tôi cũng có suy","vậy, quyền của cơ quan quản lý nhà nước sẽ mất đi. "". Tôi cũng có ruy",0.0294,0.1176,0.9943,False,False,68
+115,"nghĩ như đồng chí "" Bỏ được qui định này đi thì tốt. Cùng một lúc chúng","nghĩ như đồng chí "" Bỏ được qui định này đi thì tốt. Cùng một lúc chủng",0.0141,0.0588,0.9915,False,True,71
+116,ta thực hiện hai cơ chế (vừa Nhà nước thực hiện thu hồi đất như cách,ta thực hiện hai cơ chế (vừa Nhà nước thực hiện thu hồi đất như cách,0.0,0.0,0.9958,True,False,68
+117,"làm lâu nay, vừa khuyến khích nhà đầu tư thỏa thuận với người sử dụng","lâu nay, vừa khyến khích nhà đầu tư thỏa thuận với người sử dụng",0.0725,0.1333,0.9835,False,False,69
+118,"đất) thì phức tạp - ông Trịnh Kiên Đĩnh, phó giám đốc Sở Tài","đất) thì phức tạp - ông Trinh Kiên Đĩnh, phó giám đốc Sở Tài",0.0167,0.0714,0.9847,False,True,60
+119,"nguyên - môi trường và nhà đất Hà Nội, lên tiếng.","Nguyên - môi trường và nhà đất Hà Nộu, lên tiếng.",0.0408,0.1818,0.9907,False,False,49
+120,"Bảo vệ lập trường của cơ quan soạn thảo, Thứ trưởng Đặng Hùng Võ khẳng định","BảO vệ lập trường của cơ quan soạn thảo, Thứ trưởng Đặng Hùng Võ khẩng định",0.0267,0.125,0.9926,False,False,75
+121,""" trường hợp nhà đầu tư có nhu cầu thỏa thuận với người đang sử dụng đất, chúng","""trường hệp nhà đầu tư có nhu cầu thỏa thuận với người đang sử dụng đất, chúng",0.0253,0.1667,0.9932,False,False,79
+122,"ta cần khuyến khích vì Nhà nước chẳng mất cái gì cả "". Ông Võ "" kêu gọi "" :","ta cần khuyến khích vì Nhà nước chẳng mất cái gì cả "". Ông Võ "" kêu gọi "" :",0.0,0.0,0.9978,True,False,75
+123,"chúng ta cần thay đổi trong quan điểm, không nên để hệ thống hành chính","chúng ta cần thay đổi trong quan điểm, không nên để hệ thống hành chính",0.0,0.0,0.9973,True,False,71
+124,"ôm về mình nhiều quá, bởi ôm càng nhiều thì sai càng nhiều. Bộ trưởng Mai","ôm về mình nhiều quá, bởi ôm càng nhiều thì sai càng nhiều. Bộ trưởng Mai",0.0,0.0,0.994,True,False,73
+125,Ái Trực tiếp lời : Các nước đều áp dụng cơ chế tự thỏa thuận khi thu hồi,Ái Trực tiếp lời : Các nước đều áp dụng cơ chế tự thỏa thuận khi thu hồi,0.0,0.0,0.9929,True,False,72
+126,đất.,đất.,0.0,0.0,0.9992,True,False,4
+127,"Ngay cả trường hợp ta không qui định, người dân và doanh nghiệp vẫn thực hiện","Ngay cả trường hợp ta không qui định, người dân và doanh ngiệp vẫn thực hiện",0.013,0.0625,0.9995,False,False,77
+128,"cơ chế này. "" Nếu cứ dùng quyền lực hành chính nhà nước với mô hình khuôn","cơ chế này. "" Nếu cứ dùng quyền lực hành chính nhà nước với mô hình khuôn",0.0,0.0,0.9984,True,False,73
+129,"cứng, người dân sẽ kêu "" - ông Trực nói. Chuyện "" bố "" - "" con "". Phó giám đốc","cứng, người dân sẽ kêu "" - ông Trực nói. Chuyện "" bố "" - "" con "". Phó Giám đốc",0.0128,0.0476,0.9952,False,False,78
+130,Sở Tài nguyên - môi trường & nhà đất Hà Nội Trịnh Kiên Đĩnh đề nghị : thẩm,Sở Tài nguyên - môi trường & nhà đất Hà Nội Trịnh Kiên Đĩnh đề nghị : thẩm,0.0,0.0,0.992,True,False,74
+131,"quyền thu hồi đất, giao đất phải được thể hiện theo tinh thần "" ông bố bao trùm","quyền thu hồi đất, giao đất phải được thể hiện theo tinh thần "" ông bố bao tùm",0.0127,0.0556,0.9879,False,False,79
+132,"ông con "". Theo đó, UBND cấp tỉnh, thành phố được quyền thu hồi, giao đất","ông co "". Theo đó, UBND cấp tỉnh, thành phố được quyền thu hồi, giao đất",0.0137,0.0625,0.9927,False,False,73
+133,"thuộc thẩm quyền của UBND cấp quận, huyện (thay vì qui định như hiện nay,","thuộc thẩm quyền của UBND cấp quận, huyện (thay vì qui định như hiện nay,",0.0,0.0,0.9927,True,False,73
+134,""" ông bố "" muốn làm điều này phải thông báo cho "" ông con "" thực hiện, vừa nhiêu","nông bố "" muốn làm điều này phải thông bảo cho "" ông còn "" thực hiện, vừa nhiêu",0.05,0.2,0.958,False,False,80
+135,khê vừa không thể hiện hướng đi cải cách thủ tục hành chính).,khô vừa không thể hiện hướng đi cải cách thủ tục hành chính).,0.0164,0.0769,0.9874,False,False,61
+136,"Lập tức Thứ trưởng Đặng Hùng Võ phản ứng : "" ông bố "" có quyền của "" ông bố "",","Lập tức Thứ trưởng Đặng Hùng Võ phản ứng : "" ông bố "" có quyền của "" ông bố "",",0.0,0.0,0.9922,True,False,78
+137,""" ông con "" có quyền của "" ông con "". Luật không cho phép "" ông bố "" làm thay "" ông",""" ông con "" có quyền của "" ông con "". Luột không cho phép "" ông bố "" làm thay "" ông",0.012,0.0435,0.9847,False,False,83
+138,"con "". Trường hợp nào làm thay là phạm luật, chỉ có điều hiện nay các "" ông","con "". Trường hợp nào làm thay là phạm luật, chỉ có điều hiện nay các "" ông",0.0,0.0,0.9952,True,False,75
+139,"con "" không dám kêu mà thôi!","côn "" không dám kêu mà thôi!",0.0357,0.1429,0.9887,False,True,28
+140,KHÁI QUÁT VỀ BIỂN ĐẢO VIỆT NAM,KHÁI QUÁT VỀ BIỂN ĐẢO VIỆT NAM,0.0,0.0,0.9962,True,False,30
+141,Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Việt Nam,Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Việ Nam,0.0145,0.0625,0.996,False,False,69
+142,là một phần biển Đông.,là một phần biển Đông.,0.0,0.0,0.9978,True,False,22
+143,"Bờ biển dài 3.260 km, từ Quảng Ninh đến Kiên Giang. Như vậy cứ 100 km2","Bờ biển dài 3.260 km, từ Quảng Ninh đến Kiên Giang. Như vậy cử 100 km2",0.0143,0.0625,0.9921,False,True,70
+144,thì có 1 km bờ biển (trung bình của thế giới là 600 km2 đất liền / 1 km bờ biển).,thì có 1 km bờ biển (trung kình cảủa thể giới là 500 km2 đất liền / 1 km bờ biển).,0.0494,0.1905,0.9539,False,False,81
+145,"Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với","Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với",0.0,0.0,0.9971,True,False,75
+146,diện tích trên 1 triệu km2 (gấp 3 diện tích đất liền : 1 triệu km2 /,tiện tích trên 1 hiệu km2 bgấp 3 diện tích đất liền : triệu km2),0.1176,0.3529,0.9658,False,False,68
+147,330.000 km2),230.000 km2),0.0833,0.5,0.9441,False,False,12
+148,"Trong đó có 2 quần đảo Hoàng Sa, Trường Sa và 2.577 đảo lớn, nhỏ,","Trong đó có 2 quần đảo Hoàng Sa, Trường Sa và 2.577 đảo lớn, nhỏ,",0.0,0.0,0.9943,True,False,65
+149,"gần và xa bờ, hợp thành phòng tuyến bảo vệ, kiểm soát và làm chủ","gần và xa bờ, hợp thành phòng tuyến bảo vệ, kiểm soát và làm chủ",0.0,0.0,0.9977,True,False,64
+150,vùng biển.,vùng biển.,0.0,0.0,0.9935,True,False,10
+151,"Có vị trí chiến lược quan trọng : nối liền Thái Bình Dương với Ấn Độ Dương,","Có vị trí chiến lược quan trọng : nối liền 5 hái Bình Dương với Ấn Độ Dương,",0.0267,0.1176,0.9934,False,False,75
+152,"châu Á với châu Âu, châu Úc với Trung Đông. Giao lưu quốc tế thuận","châu Á với châu Âu, châu Úc với Trung Đông. Giao lưu quốc tế thuận",0.0,0.0,0.9921,True,False,66
+153,"lợi, phát triển ngành biển.","lợi, phát triển ngành biển.",0.0,0.0,0.9956,True,False,27
+154,Có khí hậu biển là vùng nhiệt đới tạo điều kiện cho sinh vật biển phát,Có khí hậu biển là vùng nhiệt đói tạo - điều kiện cho sinh vật biển phát,0.0429,0.125,0.9929,False,False,70
+155,"triển, tồn tại tốt.","triển, tồn tại tốt.",0.0,0.0,0.999,True,False,19
+156,"Có tài nguyên sinh vật và khoáng sản phong phú, đa dạng, quý hiếm.","Có tài nguyên sinh vật và khoáng sản phong phú, đa chạng, quý hiểm.",0.0455,0.1429,0.9925,False,False,66
+157,"Vùng biển và hải đảo nước ta có vị trí chiến lược hết sức to lớn, có ảnh hưởng","Vùng biển và hải đảo nước ta có vị trí chiến lược hết sức to lớn, có ảnh hưởng",0.0,0.0,0.9829,True,False,78
+158,trực tiếp đến sự nghiệp bảo vệ nền độc lập dân tộc và xây dựng chủ nghĩa,trực tiếp đến sự nghiệp bảo vệ nền độc lập dân tộc và xây dựng chủ nghĩa,0.0,0.0,0.9891,True,False,72
+159,"xã hội, có liên quan trực tiếp đến sự phồn vinh của đất nước, đến văn","xã hội, có liên quan trực tiếp đến sự phồn vinh của đất nước, đến văn",0.0,0.0,0.9979,True,False,69
+160,minh và hạnh phúc của nhân dân.,minh và hạnh phúc của nhân dân.,0.0,0.0,0.9914,True,False,31
+161,Chương trình hành động thực hiện Nghị quyết trung ương 9 - khóa,Chương trình hành động thực hiện Nghị quyết trung ương 9 - khóa,0.0,0.0,0.9979,True,False,63
+162,IX của Đảng bộ TP.HCM Về xây dựng Đảng : tiếp tục chỉ đạo mạnh,XX của Đảng bộ TP.HCM Về xây dựng Đảng : tiếp tục chỉ đạo mạnh,0.0161,0.0667,0.9906,False,False,62
+163,"mẽ, có hiệu quả cuộc vận động xây dựng chỉnh đốn Đảng theo tinh","mẽ, có hiệu quả cuộc vận động xây dựng chính đốn Đảng theo tinh",0.0159,0.0714,0.9901,False,True,63
+164,"thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực hiện việc","thần nghị quyết trung ương 6 (lần 20. Theo đó, tiếp tục thực hiện việc",0.0143,0.0667,0.9831,False,False,70
+165,kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bộ - công chức;,"kè khai nhà đất và cơ sở xản muất kinh doanh của cán bộ công chưt,",0.1176,0.2941,0.9466,False,False,68
+166,"tăng cường thanh kiểm tra những nơi có dấu hiệu vi phạm, đặc biệt","tăng cường thanh kiểm tra những nơi có dấu hiệu vi phạm, độc biệt",0.0154,0.0714,0.9713,False,False,65
+167,trong lĩnh vực đất đai và các công trình trọng điểm.,trong lĩnh vực đất đai và các công trình trọng điểm.,0.0,0.0,0.999,True,False,52
+168,Xử lý nghiêm minh theo pháp luật và kỷ luật của Đảng những người,Xửư lý nghiêm minh theo pháp luật và kỷ luật của Đảng những người,0.0156,0.0714,0.9805,False,False,64
+169,có hành vi sai trái và những người bao che. Thực hiện tốt các quy định,có hành vi sai trác và những người bao che. Thực hiện tốt các quy định,0.0143,0.0625,0.9911,False,False,70
+170,"đối với cán bộ lãnh đạo, quản lý để xảy ra tham nhũng, tiêu cực ở cơ","đối với ván bộ lãnh đạo, quản lý để xảy ra tham những, tiêu cực ở cở",0.0441,0.1765,0.9874,False,False,68
+171,"quan, đơn vị. Kiện toàn và tăng cường sức chiến đấu của tổ chức","quan, đơn vị. Kiện toàn và tăng cường sức chiến đấu của tổ chức",0.0,0.0,0.9862,True,False,63
+172,cơ sở Đảng. Tiếp tục đổi mới và nâng cao công tác cán bộ. Tiếp tục,cơ sở Đảng. Tiếp tục đổi mới và nâng cao công tác cán bệ. Tếp tục,0.0303,0.125,0.9886,False,False,66
+173,đổi mới phương thức lãnh đạo của cấp ủy Đảng theo phương châm,đổi mới phương thức lãnh đạo của cấp ủy Đảng theo phương châm,0.0,0.0,0.9948,True,False,61
+174,hướng mạnh về cơ sở.,hướng mạnh về cơ sở.,0.0,0.0,0.9972,True,False,20
+175,"Về cải cách hành chính : Tập trung chấn chỉnh mạnh hơn nữa kỷ cương,","Về cải cách hành chính : Tập trung chấn chỉnh mạnh hơn nữa kỷ cương,",0.0,0.0,0.9895,True,False,68
+176,"kỷ luật trong bộ máy hành chính, nâng cao tinh thần trách nhiệm và","kỳ luật trong bộ máy hành chính, nâng cao trình thần trách nhiệm và",0.0455,0.1429,0.9934,False,False,66
+177,"ý thức kỷ luật của CB - CC, nhất là trên lĩnh vực nhà đất, đầu tư,","ý thức kỷ luật của C0 - CC, nhất là trên lĩnh vực nhà đất, đầu tới,",0.0455,0.1176,0.9834,False,False,66
+178,"kinh doanh, trật tự xây dựng và giải quyết khiếu nại, tố cáo.","sinh doanh, trật tự xây dựng và giải quyết khiếu nại, tế cáo.",0.0328,0.1538,0.9947,False,False,61
+179,Xây dựng hoàn thiện hệ thống các qui trình thủ tục hành chính.,Xây dựng hoàn thiện hệ thống các quy trình thủ tục hành chính.,0.0161,0.0769,0.9942,False,False,62
+180,"Kiên quyết chấn chỉnh bộ máy hành chính các cấp, nhanh chóng","tiên quyết chấn chính bộ ny hành chính các cấp, nhanh chóng",0.0667,0.25,0.9777,False,False,60
+181,"khắc phục tình trạng quan liêu, cửa quyền, hách dịch.","khắc phục tình trạng quan lêu, cửa quyền, hách dịch.",0.0189,0.1,0.9869,False,False,53
+182,Xây dựng và phát triển đội ngũ CB - CC có chất lượng chuyên môn,Xây dựng và phoát triển đội ngũ CĐ - cC có chất lượng chuyên môn,0.0476,0.2,0.9759,False,False,63
+183,"cao, có phẩm chất, đạo đức. Kiểm tra, xử lý kiên quyết các vụ","cao, có phẩm chất, đạo đức. Kiểm tra, xử lý tiên quyết các vụ",0.0164,0.0714,0.9932,False,False,61
+184,"tham nhũng, lãng phí, làm thất thoát tài sản nhà nước... Về kinh","tham nhũng, lãng phí, làm thất thoát tài sản nhà nước.. Về kinh",0.0156,0.0769,0.9876,False,False,64
+185,"tế : Tập trung mọi nỗ lực nhằm tháo gỡ sản xuất kinh doanh,","tế : Tập trung mọi nỗ lực nhằm thác gở sản xuất hinh doanh,",0.0508,0.2143,0.9763,False,False,59
+186,đưa tốc độ tăng trưởng GDP trên địa bàn TP đạt 12% năm,đưa tốc độ tăng trưởng D0P trên địa bàn TP đạt 12% năm,0.037,0.0769,0.9755,False,False,54
+187,"2004 và trên 12% năm 2005. Phát triển nhanh các ngành dịch vụ,",2004 và trên 126 năm 2005. Phát triển nhanh các ngành dịch ạn,0.0645,0.1538,0.9675,False,False,62
+188,tái cấu trúc các ngành công nghiệp.,tái cấu trúc các ngành công nghiệp.,0.0,0.0,0.9943,True,False,35
+189,Tiếp tục nhân rộng các mô hình huy động vốn đầu tư. Tập trung khai,Tiếp tục nhân rộng các mô hình huy động vốn đầu trư. Tập trung khai,0.0152,0.0667,0.9862,False,False,66
+190,thác các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa,thác các nguồn vốn cho ngân sách. Tổng hết quá trình cổ phần hóa,0.0156,0.0714,0.9963,False,False,64
+191,doanh nghiệp nhà nước và việc tổ chức sắp xếp lại doanh nghiệp nhà,doanh nghiệp nhà nước và việc tổ chức sắp xếp lại doanh nghiệp nhà,0.0,0.0,0.9971,True,False,66
+192,nước. Triển khai quyết định của TP về một số chính sách ưu đãi,nước. Triển khai quyết định của TP về một số chính sách ưu đặu,0.0323,0.0714,0.9862,False,False,62
+193,đối với các dự án có vốn đầu tư nước ngoài. Rà soát lại chương,đối với các dự án có vốn đầu từ nước ngoài. Rà sut lại chương,0.0484,0.1333,0.9513,False,False,62
+194,trình hội nhập kinh tế của TP. Về văn hóa - xã hội : đẩy mạnh,"trình hội nhập kinh tế của TP. Về văn hóa ""- xã hội : đẩy mạnh",0.0164,0.0625,0.9632,False,False,61
+195,"xã hội hóa, phát triển xã hội học tập, ưu tiên đầu tư ngân","xã hội hóa, phát triển xã hội học tập, ưu tiên đầu từ ngân",0.0172,0.0714,0.9754,False,True,58
+196,sách cho giáo dục - đào tạo.,sách cho giáo dục - đào trạo.,0.0357,0.1429,0.9976,False,False,28
+197,Nâng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh,Nâng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh,0.0,0.0,0.9922,True,False,63
+198,"dịch vụ văn hóa; khắc phục những sơ hở, tiêu cực trong quản lý","dịch vụ văn hóa; khắc phục những sơ hở, tiêu cực trong quản lý",0.0,0.0,0.9892,True,False,62
+199,và hoạt động văn hóa. Tiếp tục tập trung nguồn lực cho chương,và hoạt động văn hóa. Tiếp tục tập trung nguồn lực cho chương,0.0,0.0,0.9973,True,False,61
+200,trình 3 giảm...,trình 3 giảm...,0.0,0.0,0.985,True,False,15

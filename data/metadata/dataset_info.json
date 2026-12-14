@@ -1,0 +1,84 @@
+{
+  "dataset_name": "HenryBui/vietnamese_handwriting_line_ocr",
+  "local_arrow_dir": "D:\\handwritten regcogition\\data\\raw\\HenryBui__vietnamese_handwriting_line_ocr",
+  "hf_splits": [
+    "train",
+    "test"
+  ],
+  "schema": {
+    "image": "Image(mode=None, decode=True)",
+    "content": "Value('string')"
+  },
+  "image_column": "image",
+  "text_column": "content",
+  "group_column": null,
+  "cross_split_train_test_overlap": 0,
+  "split_inspections": {
+    "train": {
+      "split": "train",
+      "total_rows": 7028,
+      "valid_rows": 7028,
+      "invalid_rows": 0,
+      "invalid_rate": 0.0,
+      "invalid_examples": [],
+      "image_modes": {
+        "L": 7028
+      },
+      "image_formats": {
+        "JPEG": 7028
+      },
+      "internal_duplicate_images": 0,
+      "width_summary": {
+        "min": 2048,
+        "max": 2048,
+        "mean": 2048.0
+      },
+      "height_summary": {
+        "min": 72,
+        "max": 2022,
+        "mean": 182.94
+      },
+      "text_length_summary": {
+        "min": 2,
+        "max": 158,
+        "mean": 67.81
+      }
+    },
+    "test": {
+      "split": "test",
+      "total_rows": 201,
+      "valid_rows": 201,
+      "invalid_rows": 0,
+      "invalid_rate": 0.0,
+      "invalid_examples": [],
+      "image_modes": {
+        "L": 201
+      },
+      "image_formats": {
+        "JPEG": 201
+      },
+      "internal_duplicate_images": 0,
+      "width_summary": {
+        "min": 2048,
+        "max": 2048,
+        "mean": 2048.0
+      },
+      "height_summary": {
+        "min": 129,
+        "max": 2290,
+        "mean": 228.1
+      },
+      "text_length_summary": {
+        "min": 3,
+        "max": 99,
+        "mean": 65.18
+      }
+    }
+  },
+  "split_strategy": "Giữ nguyên 100% split 'test'. Dataset không có cột writer_id/page_id, nên tách validation (10%) từ 'train' bằng StratifiedShuffleSplit (theo phân vị độ dài văn bản, seed=42).",
+  "final_split_counts": {
+    "train": 6325,
+    "val": 703,
+    "test": 201
+  }
+}

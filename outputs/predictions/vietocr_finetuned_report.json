@@ -1,0 +1,20 @@
+{
+  "model_name": "VietOCR Handwriting Fine-tuned (Mixed Replay)",
+  "base_checkpoint": "vudang449/vietocr-vietnamese-handwriting/best_ep11.pth",
+  "saved_weights": "D:\\handwritten regcogition\\models\\vietocr_finetuned\\best_vietocr.pth",
+  "best_epoch": 8,
+  "parameters": 37650217,
+  "total_training_time_sec": 33000.63,
+  "test_handwriting_201": {
+    "cer": 0.09472,
+    "wer": 0.23486,
+    "exact_line_accuracy": 0.1791,
+    "ms_per_line": 660.21
+  },
+  "benchmark_typed_16": {
+    "cer": 0.01168,
+    "wer": 0.06383,
+    "exact_line_accuracy": 0.6875
+  },
+  "plot_path": "D:\\handwritten regcogition\\outputs\\plots\\training_curves_vietocr_ft.png"
+}

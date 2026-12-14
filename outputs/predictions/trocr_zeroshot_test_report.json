@@ -1,0 +1,470 @@
+{
+  "model_name": "microsoft/trocr-small-handwritten",
+  "num_samples": 201,
+  "parameters": 61596672,
+  "cer": 0.65898,
+  "wer": 1.07784,
+  "inference_time_sec": 34.22,
+  "ms_per_line": 170.24,
+  "error_analysis": {
+    "cer_with_diacritics": 0.65898,
+    "cer_without_diacritics": 0.58434,
+    "diacritic_cer_gap": 0.07465,
+    "exact_line_accuracy": 0.0,
+    "exact_no_diacritic_accuracy": 0.0,
+    "substitution_breakdown": {
+      "total_substitutions": 6651,
+      "diacritic_only_errors": 626,
+      "diacritic_error_share": 0.0941,
+      "case_only_errors": 34,
+      "base_character_errors": 5991
+    },
+    "total_deletions": 355,
+    "total_insertions": 1628,
+    "top_confusion_pairs": [
+      {
+        "ref": "g",
+        "hyp": "y",
+        "count": 89
+      },
+      {
+        "ref": "à",
+        "hyp": "a",
+        "count": 66
+      },
+      {
+        "ref": "n",
+        "hyp": "s",
+        "count": 65
+      },
+      {
+        "ref": "c",
+        "hyp": "e",
+        "count": 61
+      },
+      {
+        "ref": "n",
+        "hyp": "a",
+        "count": 53
+      },
+      {
+        "ref": "n",
+        "hyp": "r",
+        "count": 50
+      },
+      {
+        "ref": "h",
+        "hyp": "s",
+        "count": 49
+      },
+      {
+        "ref": "c",
+        "hyp": "a",
+        "count": 47
+      },
+      {
+        "ref": "n",
+        "hyp": " ",
+        "count": 47
+      },
+      {
+        "ref": "n",
+        "hyp": "m",
+        "count": 47
+      },
+      {
+        "ref": "c",
+        "hyp": "s",
+        "count": 46
+      },
+      {
+        "ref": "c",
+        "hyp": " ",
+        "count": 46
+      },
+      {
+        "ref": "i",
+        "hyp": "s",
+        "count": 44
+      },
+      {
+        "ref": "n",
+        "hyp": "w",
+        "count": 41
+      },
+      {
+        "ref": "á",
+        "hyp": "a",
+        "count": 40
+      },
+      {
+        "ref": "n",
+        "hyp": "e",
+        "count": 40
+      },
+      {
+        "ref": "n",
+        "hyp": "t",
+        "count": 40
+      },
+      {
+        "ref": "c",
+        "hyp": "o",
+        "count": 39
+      },
+      {
+        "ref": " ",
+        "hyp": "i",
+        "count": 37
+      },
+      {
+        "ref": "u",
+        "hyp": "n",
+        "count": 36
+      },
+      {
+        "ref": "h",
+        "hyp": "d",
+        "count": 34
+      },
+      {
+        "ref": "đ",
+        "hyp": "h",
+        "count": 33
+      },
+      {
+        "ref": "h",
+        "hyp": "l",
+        "count": 32
+      },
+      {
+        "ref": "ạ",
+        "hyp": "a",
+        "count": 32
+      },
+      {
+        "ref": "h",
+        "hyp": " ",
+        "count": 32
+      },
+      {
+        "ref": "i",
+        "hyp": "e",
+        "count": 32
+      },
+      {
+        "ref": "a",
+        "hyp": "e",
+        "count": 31
+      },
+      {
+        "ref": "c",
+        "hyp": "r",
+        "count": 30
+      },
+      {
+        "ref": " ",
+        "hyp": "e",
+        "count": 30
+      },
+      {
+        "ref": "n",
+        "hyp": "i",
+        "count": 30
+      }
+    ],
+    "top_diacritic_confusion_pairs": [
+      {
+        "ref": "à",
+        "hyp": "a",
+        "count": 66
+      },
+      {
+        "ref": "á",
+        "hyp": "a",
+        "count": 40
+      },
+      {
+        "ref": "ạ",
+        "hyp": "a",
+        "count": 32
+      },
+      {
+        "ref": "ấ",
+        "hyp": "a",
+        "count": 27
+      },
+      {
+        "ref": "đ",
+        "hyp": "d",
+        "count": 25
+      },
+      {
+        "ref": "â",
+        "hyp": "a",
+        "count": 25
+      },
+      {
+        "ref": "ê",
+        "hyp": "e",
+        "count": 24
+      },
+      {
+        "ref": "ì",
+        "hyp": "i",
+        "count": 23
+      },
+      {
+        "ref": "ó",
+        "hyp": "o",
+        "count": 22
+      },
+      {
+        "ref": "ế",
+        "hyp": "e",
+        "count": 22
+      },
+      {
+        "ref": "í",
+        "hyp": "i",
+        "count": 19
+      },
+      {
+        "ref": "ả",
+        "hyp": "a",
+        "count": 18
+      },
+      {
+        "ref": "ậ",
+        "hyp": "a",
+        "count": 16
+      },
+      {
+        "ref": "ề",
+        "hyp": "e",
+        "count": 16
+      },
+      {
+        "ref": "ể",
+        "hyp": "e",
+        "count": 15
+      },
+      {
+        "ref": "ệ",
+        "hyp": "e",
+        "count": 14
+      },
+      {
+        "ref": "ị",
+        "hyp": "i",
+        "count": 13
+      },
+      {
+        "ref": "ô",
+        "hyp": "o",
+        "count": 13
+      },
+      {
+        "ref": "ý",
+        "hyp": "y",
+        "count": 13
+      },
+      {
+        "ref": "ố",
+        "hyp": "o",
+        "count": 13
+      },
+      {
+        "ref": "ầ",
+        "hyp": "a",
+        "count": 11
+      },
+      {
+        "ref": "ă",
+        "hyp": "a",
+        "count": 11
+      },
+      {
+        "ref": "ộ",
+        "hyp": "o",
+        "count": 9
+      },
+      {
+        "ref": "ụ",
+        "hyp": "u",
+        "count": 9
+      },
+      {
+        "ref": "ỉ",
+        "hyp": "i",
+        "count": 8
+      }
+    ],
+    "top_deleted_chars": [
+      {
+        "char": " ",
+        "count": 54
+      },
+      {
+        "char": "c",
+        "count": 25
+      },
+      {
+        "char": "n",
+        "count": 20
+      },
+      {
+        "char": "đ",
+        "count": 19
+      },
+      {
+        "char": "t",
+        "count": 17
+      },
+      {
+        "char": "h",
+        "count": 15
+      },
+      {
+        "char": "i",
+        "count": 13
+      },
+      {
+        "char": "r",
+        "count": 11
+      },
+      {
+        "char": "b",
+        "count": 9
+      },
+      {
+        "char": "à",
+        "count": 9
+      },
+      {
+        "char": "ệ",
+        "count": 8
+      },
+      {
+        "char": "g",
+        "count": 8
+      },
+      {
+        "char": "á",
+        "count": 7
+      },
+      {
+        "char": "l",
+        "count": 7
+      },
+      {
+        "char": "u",
+        "count": 7
+      }
+    ],
+    "top_inserted_chars": [
+      {
+        "char": " ",
+        "count": 168
+      },
+      {
+        "char": "a",
+        "count": 162
+      },
+      {
+        "char": "i",
+        "count": 151
+      },
+      {
+        "char": "e",
+        "count": 149
+      },
+      {
+        "char": "s",
+        "count": 108
+      },
+      {
+        "char": "o",
+        "count": 85
+      },
+      {
+        "char": "t",
+        "count": 82
+      },
+      {
+        "char": "h",
+        "count": 63
+      },
+      {
+        "char": "r",
+        "count": 55
+      },
+      {
+        "char": "d",
+        "count": 55
+      },
+      {
+        "char": "'",
+        "count": 54
+      },
+      {
+        "char": "u",
+        "count": 51
+      },
+      {
+        "char": "l",
+        "count": 47
+      },
+      {
+        "char": "m",
+        "count": 44
+      },
+      {
+        "char": "w",
+        "count": 44
+      }
+    ]
+  },
+  "sample_predictions": [
+    {
+      "ground_truth": "BẢN CHẤT CỦA THÀNH CÔNG",
+      "prediction": "Bair chair cue Thank come"
+    },
+    {
+      "ground_truth": "Đã bao giờ bạn tự hỏi thành công là gì mà bao kẻ bỏ cả cuộc đời mình theo đuổi? Phải chăng",
+      "prediction": "He has got her Mr. Neil Marsh using a six man he told various skirmish then don't feel : along"
+    },
+    {
+      "ground_truth": "đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết? Hay đó là cách nói",
+      "prediction": "She has kept a vast human habit among major , Mr. Church was chair today chief ? ' Shaydo' to reach no ."
+    },
+    {
+      "ground_truth": "khác của từ thành đạt, nghĩa là có được một cuộc sống giàu sang, được mọi người nể phục?",
+      "prediction": "While ever Mr. Frank , night , rather too visible alive every group sang , shine my rights , ' neither"
+    },
+    {
+      "ground_truth": "Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.",
+      "prediction": "vary this ban may drank due this given de \" being ninth say again ."
+    },
+    {
+      "ground_truth": "Cuộc sống sẽ chỉ cho bạn có những người thành đạt được thành công theo một cách giản dị đến bất",
+      "prediction": "were very so chii she has it making night thanks that she should any the most and given-hitting"
+    },
+    {
+      "ground_truth": "ngờ",
+      "prediction": "ags ."
+    },
+    {
+      "ground_truth": "Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những món ăn mẹ thích nhân",
+      "prediction": "Their song I'm I'm I am so soon best as along the ' Duke was help , not being man on the third studio"
+    },
+    {
+      "ground_truth": "ngày 8 - 3. Món canh có thể hơi mặn, món cá sốt đáng lẽ phải có màu đỏ sậm thì lại ngả sang",
+      "prediction": "myself & - 3 . Minis can't be the hair man , men eat they light up man sick when the largest gang"
+    },
+    {
+      "ground_truth": "màu... đen cháy. Nhưng nhìn mâm cơm, mẹ vẫn cười. Bởi vì hai bố con không thể thành",
+      "prediction": "man ... . Alan chair , Nhuling which man , me was also , but \" she said ' can taking the stand"
+    }
+  ]
+}
